@@ -257,6 +257,9 @@ Some descriptions are from:
 - claude-proxy [🛈](https://github.com/MorseWayne/claude-proxy)
   - A multi-model gateway for Claude Code and other Anthropic API clients that routes requests to OpenAI, GitHub Copilot, Google, OpenRouter and custom backends, with OAuth support, rate limiting, request deduplication, SQLite-backed metrics and a TUI dashboard, shipped as a single static binary.
   - Tags: Claude Code, dashboard, LLM gateway, proxy, rate limiting, single-binary, terminal interface, source: Rust
+- CleanYourTV [🛈](https://github.com/Gathin23/cleanyourtv)
+  - A debloating toolkit for Android TV and Google TV that uses ADB over Wi-Fi to disable telemetry, ads, and preloaded apps without root, and installs a lightweight home-screen launcher, with a restore script to undo changes.
+  - Tags: ad blocker, Android, command line, cross-platform, customization, privacy, source: Java, source: Python
 - cliamp [🛈](https://github.com/bjarneo/cliamp)
   - A retro Winamp-inspired terminal music player that plays local files, radio streams, and podcasts alongside YouTube, Spotify, SoundCloud, Navidrome, Plex, and Jellyfin, with a spectrum visualizer, parametric EQ, and Lua plugins.
   - Tags: audio, cross-platform, music player, streaming, terminal interface, YouTube, source: Go
@@ -728,6 +731,9 @@ Some descriptions are from:
 - Glasskube [🛈](https://github.com/glasskube/glasskube)
   - Next generation Kubernetes package manager with GUI and CLI, featuring typesafe configuration, dependency management, and GitOps integration.
   - Tags: command line, GUI, Kubernetes, package manager, source: Go
+- Glean [🛈](https://www.glean.com/)
+  - An enterprise AI platform that connects to company apps and data such as Slack, Google Drive, and Jira to provide permission-aware search, cited answers, content creation, and AI agents.
+  - Tags: AI agents, AI-powered, LLM, No source code, search
 - GlotLID [🛈](https://github.com/cisnlp/GlotLID)
   - GlotLID is an open-source language identification model with support for more than 1600 languages.
   - Tags: language detection, natural language processing, source: Python
@@ -1823,6 +1829,9 @@ Some descriptions are from:
 - Sherlock [🛈](https://github.com/sherlock-project/sherlock)
   - A command-line tool that hunts for usernames across 400+ social networks simultaneously to locate online accounts associated with a target username.
   - Tags: command line, OSINT, social media, username search, source: Python
+- shirudo [🛈](https://github.com/shirudo-dev/shirudo)
+  - A BPF-based security platform for Linux that builds, signs, and distributes micropatches (BPF programs, kernel livepatches, and userspace runtime patches) through an OCI registry, with TPM-backed attestation and no daemon on target nodes.
+  - Tags: command line, Linux, Linux kernel, sandboxing, security, source: C
 - Shutter Encoder [🛈](https://github.com/paulpacifico/shutter-encoder)
   - A free, cross-platform video, audio, and image encoding application built on FFmpeg, offering codec conversion, batch processing with presets, lossless cutting/trimming, subtitle and color correction tools, and web video downloading.
   - Tags: file conversion, GUI, video, video downloader, video editing, source: Java
@@ -2351,6 +2360,9 @@ Some descriptions are from:
 - Zvec [🛈](https://github.com/alibaba/zvec)
   - An open-source, in-process vector database built on Alibaba's Proxima search engine, delivering production-grade low-latency similarity search with minimal setup. Supports dense and sparse vectors, hybrid search with structured filtering, and runs as an embedded library without external servers.
   - Tags: database, semantic search, vector database, vector search, source: C++
+- Zword [🛈](https://github.com/sai2fast/zword)
+  - A reverse engineering engine for AI agents that decompiles whole binaries into typed C pseudocode, with cross-references, binary diffing, debugging, and Ghidra/IDA import and export, available as a CLI and MCP server.
+  - Tags: AI agents, binary, command line, cross-platform, debugger, decompiler, Model Context Protocol (MCP), reverse engineering, source: Rust
 - Ásbrú Connection Manager [🛈](https://github.com/asbru-cm/asbru-cm)
   - A GUI connection manager for remote terminal sessions that organizes hosts into clusters and automates repetitive tasks with pre- and post-connection commands, Expect-based macros, KeePassXC integration, proxy support, and Wake-on-LAN.
   - Tags: automation, connection manager, GUI, remote access, SSH, terminal emulator, Wake-on-LAN, source: Perl
@@ -2363,17 +2375,17 @@ Some descriptions are from:
 List of tags with occurrences in the brackets:
 
 - 3D image generation (1)
-- ad blocker (2)
+- ad blocker (3)
 - agent builder (3)
 - agent memory (1)
 - agentic coding (17)
-- AI agents (42)
+- AI agents (44)
 - AI evaluation (2)
 - AI personal assistant (11)
-- AI-powered (77)
+- AI-powered (78)
 - AlphaZero (1)
 - analytics (4)
-- Android (6)
+- Android (7)
 - API (12)
 - API development platform (4)
 - API testing (6)
@@ -2387,7 +2399,7 @@ List of tags with occurrences in the brackets:
 - AWS emulator (1)
 - backup (7)
 - benchmarking (3)
-- binary (6)
+- binary (7)
 - book collections (2)
 - bookmark (3)
 - bootable USB (2)
@@ -2409,7 +2421,7 @@ List of tags with occurrences in the brackets:
 - code review (3)
 - code search (9)
 - coloring (3)
-- command line (276)
+- command line (279)
 - command line: cat (1)
 - command line: cd (2)
 - command line: diff (3)
@@ -2442,9 +2454,9 @@ List of tags with occurrences in the brackets:
 - connection manager (3)
 - container (24)
 - content extractor (11)
-- cross-platform (55)
+- cross-platform (57)
 - CSV (8)
-- customization (7)
+- customization (8)
 - dashboard (26)
 - data anonymization (1)
 - data formatter (5)
@@ -2459,9 +2471,9 @@ List of tags with occurrences in the brackets:
 - database management (6)
 - database schema (1)
 - database transfer (1)
-- debugger (4)
+- debugger (5)
 - debugging (8)
-- decompiler (1)
+- decompiler (2)
 - decompression (5)
 - deduplication (11)
 - deep learning (41)
@@ -2549,9 +2561,9 @@ List of tags with occurrences in the brackets:
 - library (51)
 - link management (1)
 - linter (12)
-- Linux (10)
-- Linux kernel (1)
-- LLM (46)
+- Linux (11)
+- Linux kernel (2)
+- LLM (47)
 - LLM gateway (6)
 - LLM management (5)
 - LLM-ready (5)
@@ -2567,7 +2579,7 @@ List of tags with occurrences in the brackets:
 - mesh network (4)
 - metrics (7)
 - mobile (2)
-- Model Context Protocol (MCP) (12)
+- Model Context Protocol (MCP) (13)
 - model merging (1)
 - monitoring (55)
 - multi-language (12)
@@ -2579,7 +2591,7 @@ List of tags with occurrences in the brackets:
 - network (46)
 - network scan (15)
 - Nix (1)
-- No source code (4)
+- No source code (5)
 - note-taking (4)
 - notifications (10)
 - object detection (3)
@@ -2607,7 +2619,7 @@ List of tags with occurrences in the brackets:
 - Polars (1)
 - PostgreSQL (10)
 - presentation (2)
-- privacy (19)
+- privacy (20)
 - Privileged Access Management (PAM) (1)
 - process management (5)
 - profiler (3)
@@ -2630,21 +2642,21 @@ List of tags with occurrences in the brackets:
 - renaming (2)
 - replication (1)
 - report (4)
-- reverse engineering (7)
+- reverse engineering (8)
 - reverse proxy (5)
 - reverse SSH (1)
 - RSS (3)
 - S3 (8)
-- sandboxing (8)
+- sandboxing (9)
 - scheduler (7)
 - schema validation (1)
 - screensaver (1)
 - screenshot (5)
-- search (17)
+- search (18)
 - search engine (4)
 - secret management (3)
 - secrets detector (2)
-- security (47)
+- security (48)
 - self-hosted (58)
 - semantic search (6)
 - serialization (1)
@@ -2656,7 +2668,7 @@ List of tags with occurrences in the brackets:
 - SMTP server (2)
 - social media (3)
 - source control system (3)
-- source: C (31)
+- source: C (32)
 - source: C# (5)
 - source: C++ (28)
 - source: Clojure (2)
@@ -2665,7 +2677,7 @@ List of tags with occurrences in the brackets:
 - source: Elixir (2)
 - source: Go (112)
 - source: HTML (1)
-- source: Java (8)
+- source: Java (9)
 - source: JavaScript (23)
 - source: Kotlin (2)
 - source: Lua (1)
@@ -2673,9 +2685,9 @@ List of tags with occurrences in the brackets:
 - source: Perl (1)
 - source: PHP (3)
 - source: PowerShell (1)
-- source: Python (195)
+- source: Python (196)
 - source: Ruby (5)
-- source: Rust (183)
+- source: Rust (184)
 - source: Shell (12)
 - source: TypeScript (92)
 - source: Zig (4)

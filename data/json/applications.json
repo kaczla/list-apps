@@ -985,6 +985,21 @@
         ]
     },
     {
+        "name": "CleanYourTV",
+        "url": "https://github.com/Gathin23/cleanyourtv",
+        "description": "A debloating toolkit for Android TV and Google TV that uses ADB over Wi-Fi to disable telemetry, ads, and preloaded apps without root, and installs a lightweight home-screen launcher, with a restore script to undo changes.",
+        "tags": [
+            "ad blocker",
+            "Android",
+            "command line",
+            "cross-platform",
+            "customization",
+            "privacy",
+            "source: Java",
+            "source: Python"
+        ]
+    },
+    {
         "name": "cliamp",
         "url": "https://github.com/bjarneo/cliamp",
         "description": "A retro Winamp-inspired terminal music player that plays local files, radio streams, and podcasts alongside YouTube, Spotify, SoundCloud, Navidrome, Plex, and Jellyfin, with a spectrum visualizer, parametric EQ, and Lua plugins.",
@@ -2782,6 +2797,18 @@
             "Kubernetes",
             "package manager",
             "source: Go"
+        ]
+    },
+    {
+        "name": "Glean",
+        "url": "https://www.glean.com/",
+        "description": "An enterprise AI platform that connects to company apps and data such as Slack, Google Drive, and Jira to provide permission-aware search, cited answers, content creation, and AI agents.",
+        "tags": [
+            "AI agents",
+            "AI-powered",
+            "LLM",
+            "No source code",
+            "search"
         ]
     },
     {
@@ -7006,6 +7033,19 @@
         ]
     },
     {
+        "name": "shirudo",
+        "url": "https://github.com/shirudo-dev/shirudo",
+        "description": "A BPF-based security platform for Linux that builds, signs, and distributes micropatches (BPF programs, kernel livepatches, and userspace runtime patches) through an OCI registry, with TPM-backed attestation and no daemon on target nodes.",
+        "tags": [
+            "command line",
+            "Linux",
+            "Linux kernel",
+            "sandboxing",
+            "security",
+            "source: C"
+        ]
+    },
+    {
         "name": "Shutter Encoder",
         "url": "https://github.com/paulpacifico/shutter-encoder",
         "description": "A free, cross-platform video, audio, and image encoding application built on FFmpeg, offering codec conversion, batch processing with presets, lossless cutting/trimming, subtitle and color correction tools, and web video downloading.",
@@ -9033,6 +9073,22 @@
             "vector database",
             "vector search",
             "source: C++"
+        ]
+    },
+    {
+        "name": "Zword",
+        "url": "https://github.com/sai2fast/zword",
+        "description": "A reverse engineering engine for AI agents that decompiles whole binaries into typed C pseudocode, with cross-references, binary diffing, debugging, and Ghidra/IDA import and export, available as a CLI and MCP server.",
+        "tags": [
+            "AI agents",
+            "binary",
+            "command line",
+            "cross-platform",
+            "debugger",
+            "decompiler",
+            "Model Context Protocol (MCP)",
+            "reverse engineering",
+            "source: Rust"
         ]
     },
     {
