@@ -17,6 +17,9 @@ Some descriptions are from:
 - AdGuard Home [🛈](https://github.com/AdguardTeam/AdGuardHome)
   - A network-wide DNS server that blocks ads and trackers across all connected devices, with a built-in DHCP server, encrypted DNS support (DoH/DoT/DNSCrypt), and per-device filtering.
   - Tags: ad blocker, network, privacy, self-hosted, source: Go
+- Aegis Authenticator [🛈](https://github.com/beemdevelopment/Aegis)
+  - A free and secure two-factor authentication app for Android that supports HOTP and TOTP, with an encrypted vault and backups.
+  - Tags: Android, authentication, encryption, mobile, offline, security, source: Java
 - age [🛈](https://github.com/FiloSottile/age)
   - A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.
   - Tags: command line, encryption
@@ -56,6 +59,9 @@ Some descriptions are from:
 - aisuite [🛈](https://github.com/andrewyng/aisuite)
   - A lightweight Python library providing a unified API for working with multiple generative AI providers enabling developers to build LLM-based and agentic applications with minimal setup.
   - Tags: agent builder, AI-powered, API, library, LLM, source: Python
+- AliasVault [🛈](https://github.com/aliasvault/aliasvault)
+  - An end-to-end encrypted password and email alias manager with a built-in email server for creating a unique identity for every website.
+  - Tags: email, encryption, passwords, privacy, self-hosted, source: TypeScript
 - allocscope [🛈](https://github.com/matt-kimball/allocscope)
   - allocscope is a tool for tracking down where the most egregiously large allocations are occurring in a C, C++ or Rust codebase.
   - Tags: library, memory management, source: Rust
@@ -68,12 +74,21 @@ Some descriptions are from:
 - Amurex [🛈](https://github.com/thepersonalaicompany/amurex)
   - An open-source AI meeting copilot providing real-time suggestions, automatic summaries, action item extraction, and follow-up email generation for Google Meet and Microsoft Teams.
   - Tags: AI-powered, automation, chat, meetings, source: JavaScript
+- anarlog [🛈](https://github.com/fastrepl/anarlog)
+  - A local-first AI notepad for private meetings that works without a meeting bot, stores data in local SQLite, and lets you use your own model keys.
+  - Tags: AI-powered, GUI, meetings, note-taking, privacy, transcription, source: Rust
+- Anubis [🛈](https://github.com/TecharoHQ/anubis)
+  - A web AI firewall that challenges incoming connections to protect websites from scraper bots and AI crawlers.
+  - Tags: filtering, reverse proxy, security, self-hosted, source: Go
 - AnythingLLM [🛈](https://github.com/Mintplex-Labs/anything-llm)
   - An all-in-one desktop and Docker AI application with built-in RAG, no-code agent builder, MCP compatibility, multi-user support, and integration with 30+ LLM providers for creating private ChatGPT-like systems.
   - Tags: agent builder, AI-powered, automation, chat, GUI, LLM, RAG, source: JavaScript
 - Apprise [🛈](https://github.com/caronc/apprise)
   - Apprise is a library that allows developers to send notifications to almost all of the most popular notification services available. It features a common and intuitive notification syntax and it supports the handling of images and attachments. A list of notification types and services supported by Apprise is available.
   - Tags: notifications
+- Arcane [🛈](https://github.com/getarcaneapp/arcane)
+  - A modern web interface for managing Docker, designed to be approachable for everyone.
+  - Tags: Docker, management, self-hosted, web UI, source: Go
 - ArchiveBox [🛈](https://github.com/ArchiveBox/ArchiveBox)
   - A self-hosted web archiving tool that saves websites from URLs, bookmarks, browser history or RSS feeds as HTML, PDF, screenshots, WARC and media, available via CLI, web UI and REST API.
   - Tags: archive, bookmark, command line, self-hosted, web UI, website, source: Python
@@ -92,6 +107,9 @@ Some descriptions are from:
 - atuin [🛈](https://github.com/atuinsh/atuin)
   - Shell history replacement that stores commands in a local SQLite database with rich metadata (exit code, duration, hostname), a full-screen search UI, and optional encrypted cross-machine synchronisation.
   - Tags: command line, shell, shell history, SQLite, syncing, source: Rust
+- Audiobookshelf [🛈](https://github.com/audiobookshelf/audiobookshelf)
+  - A self-hosted audiobook and podcast server with multi-user support, progress syncing across devices, automatic podcast downloads, and mobile apps.
+  - Tags: audio, self-hosted, streaming, syncing, web UI, source: JavaScript
 - AudioCraft [🛈](https://github.com/facebookresearch/audiocraft)
   - AudioCraft is a PyTorch library for deep learning research on audio generation.
   - Tags: audio generation, deep learning, music generation, speech generation, source: Python
@@ -116,6 +134,9 @@ Some descriptions are from:
 - Back In Time [🛈](https://github.com/bit-team/backintime)
   - A graphical and command-line frontend for incremental backups using rsync, transferring modified files and hard-linking unchanged ones to save storage, with scheduling and remote SSH support.
   - Tags: backup, command line, GUI, Linux, syncing, source: Python
+- Backrest [🛈](https://github.com/garethgeorge/backrest)
+  - A web UI and orchestrator for restic that schedules backups, browses snapshots, restores files, and manages repository health.
+  - Tags: backup, scheduler, self-hosted, web UI, source: Go
 - Bananas [🛈](https://github.com/mistweaverco/bananas)
   - A cross-platform peer-to-peer screen sharing application for Mac, Windows, and Linux that requires no user accounts or server infrastructure.
   - Tags: cross-platform, P2P, remote desktop, source: TypeScript
@@ -218,6 +239,9 @@ Some descriptions are from:
 - carbonyl [🛈](https://github.com/fathyb/carbonyl)
   - Carbonyl is a Chromium based browser built to run in a terminal.
   - Tags: command line, web browser, source: Rust
+- CasaOS [🛈](https://github.com/IceWhaleTech/CasaOS)
+  - A simple personal cloud system that turns a machine into a home server, with a Docker app store, file management, and a web dashboard.
+  - Tags: cloud, dashboard, Docker, homelab, self-hosted, web UI, source: Go
 - catp [🛈](https://github.com/rapiz1/catp)
   - catp is a tool for printing the output of a running process. It uses ptrace to intercept syscall and extracts data from the syscall write. catp works for most applications on x86_64 Linux systems. It requires root privilege to run in most systems.
   - Tags: command line, debugging
@@ -284,6 +308,9 @@ Some descriptions are from:
 - Codex CLI [🛈](https://github.com/openai/codex)
   - A local coding agent from OpenAI that runs in your terminal, enabling developers to leverage AI assistance directly from the command line without requiring a web browser or IDE integration.
   - Tags: agentic coding, AI agents, code generation, command line, OpenAI, source: Rust
+- Codex Security [🛈](https://github.com/openai/codex-security)
+  - A security harness from OpenAI for finding, validating, and fixing code vulnerabilities, available as a CLI, a TypeScript SDK, and a GitHub Action.
+  - Tags: AI-powered, CI/CD, command line, library, security, vulnerability scanner, source: TypeScript
 - Codon [🛈](https://github.com/exaloop/codon)
   - A high-performance Python compiler that translates code to native machine code without runtime overhead, delivering 10-100x typical speedups compared to standard Python while maintaining near C/C++ performance levels.
   - Tags: compiler, source: Python
@@ -314,6 +341,9 @@ Some descriptions are from:
 - Coqui TTS [🛈](https://github.com/coqui-ai/TTS)
   - A deep learning text-to-speech toolkit with pretrained models for 1100+ languages, voice cloning capabilities, and low-latency streaming support.
   - Tags: audio, deep learning, multi-language, speech generation, text-to-speech, source: Python
+- Cosmopolitan [🛈](https://github.com/jart/cosmopolitan)
+  - A C library that makes C/C++ a build-once run-anywhere language, producing binaries that run natively on Linux, macOS, Windows, and BSD without an interpreter or virtual machine.
+  - Tags: binary, compiler, cross-platform, library, source: C
 - counts [🛈](https://github.com/nnethercote/counts)
   - counts is a command line tool for ad hoc profiling. It tallies line frequencies within text files and shows the total line count with all the unique lines ordered by frequency and individual and cumulative percentages. counts supports weighting and negative weights are allowed.
   - Tags: command line, profiler
@@ -380,6 +410,9 @@ Some descriptions are from:
 - Dashy [🛈](https://github.com/lissy93/dashy)
   - A self-hostable personal dashboard homepage for organizing and accessing self-hosted services, with status monitoring, widgets, themes, and a UI editor.
   - Tags: dashboard, homelab, self-hosted, web UI, source: JavaScript
+- Data Formulator [🛈](https://github.com/microsoft/data-formulator)
+  - An AI-powered tool from Microsoft for connecting, exploring, and visualizing data in one interactive workspace.
+  - Tags: AI agents, AI-powered, data processing, visualization, web UI, source: Python
 - Databasement [🛈](https://github.com/David-Crty/databasement)
   - A self-hosted database backup manager with a web UI for scheduling, running and restoring backups across multiple database engines and storage backends, with SSH tunneling and remote agent support.
   - Tags: backup, database, database management, scheduler, self-hosted, SSH, web UI, source: PHP
@@ -401,18 +434,27 @@ Some descriptions are from:
 - DBeaver [🛈](https://github.com/dbeaver/dbeaver)
   - Free multi-platform database tool for developers, SQL programmers, database administrators and analysts.
   - Tags: database, GUI, SQL
+- ddgs [🛈](https://github.com/deedy5/ddgs)
+  - A metasearch library that aggregates text, image, video, news, and book results from multiple web search services, with a CLI, an API server, and an MCP server.
+  - Tags: API, command line, library, Model Context Protocol (MCP), web search, source: Python
 - Deep-Live-Cam [🛈](https://github.com/hacksider/Deep-Live-Cam)
   - Real-time face swapping and deepfake video creation application using a single image, with GPU acceleration support for NVIDIA, AMD, and Apple Silicon.
   - Tags: deep learning, deepfake, face swapping, GPU, GUI, image, video, source: Python
 - DeepFace [🛈](https://github.com/serengil/deepface)
   - A lightweight Python library for face recognition and facial attribute analysis wrapping state-of-the-art deep learning models, supporting verification, recognition, and demographic analysis.
   - Tags: computer vision, deep learning, face recognition, source: Python
+- DeepInfer [🛈](https://github.com/deepseek-ai/DeepInfer)
+  - A high-performance, large-scale inference framework for DeepSeek models with optimized kernels, parallelism, and structured outputs.
+  - Tags: framework, GPU, inference, LLM, source: Python
 - Deepnote [🛈](https://github.com/deepnote/deepnote)
   - A drop-in replacement for Jupyter with an AI-first design, sleek UI, and native data integrations that enables working with Python, R, and SQL locally before scaling to cloud collaboration.
   - Tags: AI-powered, data processing, Jupyter, source: TypeScript
 - DeerFlow [🛈](https://github.com/bytedance/deer-flow)
   - A community-driven Deep Research framework combining language models with specialized tools for web search, crawling, and Python code execution with multi-agent research system.
   - Tags: AI-powered, code execution, web scraper, web search, source: Python
+- Defuddle [🛈](https://github.com/kepano/defuddle)
+  - Extracts the main content of web pages as clean HTML or Markdown by removing clutter such as comments, sidebars, headers, and footers; an alternative to Mozilla Readability.
+  - Tags: content extractor, HTML, library, Markdown, source: TypeScript
 - delta [🛈](https://github.com/dandavison/delta)
   - delta is a syntax-highlighting pager for git, diff, and grep output.
   - Tags: command line, diff, command line: diff, source: Rust
@@ -536,6 +578,9 @@ Some descriptions are from:
 - EasyTier [🛈](https://github.com/EasyTier/EasyTier)
   - A decentralized mesh VPN that creates secure peer-to-peer virtual networks with NAT traversal, WireGuard integration, and zero-copy performance across platforms.
   - Tags: cross-platform, encryption, mesh network, network, P2P, self-hosted, VPN, source: Rust
+- Eclipse Mosquitto [🛈](https://github.com/eclipse-mosquitto/mosquitto)
+  - An open source MQTT broker supporting protocol versions 5.0, 3.1.1, and 3.1, with C and C++ client libraries and command-line publish/subscribe utilities.
+  - Tags: command line, library, message broker, MQTT, source: C
 - eDEX-UI [🛈](https://github.com/GitSquared/edex-ui)
   - eDEX-UI is a fullscreen, cross-platform terminal emulator and system monitor that looks and feels like a sci-fi computer interface.
   - Tags: terminal emulator
@@ -560,6 +605,9 @@ Some descriptions are from:
 - envio [🛈](https://github.com/humblepenguinn/envio)
   - Envio is a command-line tool that simplifies the management of environment variables across multiple profiles. It allows users to easily switch between different configurations and apply them to their current environment.
   - Tags: command line, environment manager, source: Rust
+- evcc [🛈](https://github.com/evcc-io/evcc)
+  - An EV charge controller and home energy management system that works locally without relying on cloud services.
+  - Tags: energy management, self-hosted, smart home, web UI, source: Go
 - exa [🛈](https://github.com/ogham/exa)
   - exa is a modern replacement for ls.
   - Tags: command line, file listing, command line: ls, source: Rust
@@ -578,6 +626,9 @@ Some descriptions are from:
 - FaceSwap [🛈](https://github.com/deepfakes/faceswap)
   - A deep learning tool for face recognition and swapping in images and videos with extract, train, and convert workflows and GPU acceleration.
   - Tags: computer vision, deep learning, face recognition, face swapping, image, video, source: Python
+- Faker [🛈](https://github.com/joke2k/faker)
+  - A Python package that generates fake data for bootstrapping databases, stress testing, and anonymizing production data.
+  - Tags: command line, data anonymization, data generator, library, source: Python
 - Faker.js [🛈](https://github.com/jofftiquez/faker-js-ui)
   - Use Faker.js UI to easiliy generate fake (but realistic) data for testing and development using Faker.js.
   - Tags: data generator, source: JavaScript
@@ -599,9 +650,18 @@ Some descriptions are from:
 - fdupes [🛈](https://github.com/adrianlopezroche/fdupes)
   - fdupes is a program for identifying or deleting duplicate files residing within specified directories.
   - Tags: command line, deduplication, deletion tool, source: C
+- ffmpeg-skill [🛈](https://github.com/kajisho5/ffmpeg-skill)
+  - A local video editing skill for AI coding agents that turns requested changes into FFmpeg edits and checks the resulting file.
+  - Tags: AI agents, command line, video editing, source: Rust
 - ffmpeg-webCLI [🛈](https://github.com/tejaswigowda/ffmpeg-webCLI)
   - A browser-based video editor running ffmpeg.wasm locally with 30+ operations including conversion, compression, trimming, GIF creation, filters, and Whisper auto-captioning, plus batch processing, operation chaining, and offline PWA support.
   - Tags: file conversion, offline, transcription, video, video editing, WebAssembly, source: JavaScript
+- Fider [🛈](https://github.com/getfider/fider)
+  - A feedback portal where customers can submit feature requests and suggestions and help prioritize them.
+  - Tags: customer support, self-hosted, web UI, source: Go
+- FileCodeBox [🛈](https://github.com/vastsa/FileCodeBox)
+  - A self-hosted service for sharing files and text through pickup codes, with expiry limits, end-to-end encryption, and direct P2P transfer.
+  - Tags: encryption, file transfer, P2P, self-hosted, web UI, source: Python
 - finch [🛈](https://github.com/runfinch/finch)
   - The Finch CLI an open source client for container development.
   - Tags: container, developer environment
@@ -668,6 +728,9 @@ Some descriptions are from:
 - generate-subtitles [🛈](https://github.com/mayeaux/generate-subtitles)
   - Generate transcripts for audio and video content with a user friendly UI, powered by Open AI's Whisper with automatic translations powered by LibreTranslate.
   - Tags: transcription
+- ggml [🛈](https://github.com/ggml-org/ggml)
+  - A portable, dependency-free tensor library for machine learning with integer quantization and support for a broad range of hardware backends.
+  - Tags: cross-platform, inference, library, machine learning, quantization, source: C++
 - Ghost Downloader 3 [🛈](https://github.com/XiaoYouChR/Ghost-Downloader-3)
   - A cross-platform, multi-protocol download manager supporting HTTP, BitTorrent/Magnet, FTP, M3U8, MPEG-DASH and eD2k, with YouTube/Bilibili video downloads, a browser extension for media sniffing, an aria2-compatible RPC API and a plugin system.
   - Tags: browser extension, cross-platform, downloader, GUI, P2P, video downloader, source: Python
@@ -743,6 +806,9 @@ Some descriptions are from:
 - GoBackup [🛈](https://github.com/gobackup/gobackup)
   - A dependency-free CLI tool for scheduling backups of databases and files to cloud storage, supporting MySQL, PostgreSQL, Redis and MongoDB, S3, GCS and Azure targets, compression, encryption and a web UI.
   - Tags: backup, cloud, command line, compression, database, encryption, scheduler, web UI, source: Go
+- God's Eye View [🛈](https://github.com/bilawalsidhu/gods-eye-view)
+  - A spy-satellite simulator in the browser that uses real data to track satellites, planes, ships, and public cameras on a 3D globe.
+  - Tags: geolocation, OSINT, visualization, web UI, source: JavaScript
 - GoFakeS3 [🛈](https://github.com/johannesboyne/gofakes3)
   - A fake AWS S3 object storage server for local development and integration testing, implementing the S3 API to allow testing of S3-dependent code without a real AWS account.
   - Tags: S3, source: Go
@@ -755,12 +821,21 @@ Some descriptions are from:
 - Gopeed [🛈](https://github.com/GopeedLab/gopeed)
   - A modern cross-platform download manager supporting HTTP, BitTorrent, and Magnet protocols, built with Golang and Flutter, with browser extension integration and an extensible API.
   - Tags: cross-platform, downloader, file transfer, source: Go
+- Gotify [🛈](https://github.com/gotify/server)
+  - A simple self-hosted server for sending messages via a REST API and receiving them in real time over WebSocket, with a web UI, plugins, and an Android app.
+  - Tags: notifications, self-hosted, web UI, source: Go
 - gpg-tui [🛈](https://github.com/orhun/gpg-tui)
   - A terminal user interface for managing GnuPG keys, easing operations such as listing, exporting, and signing keys.
   - Tags: command line, encryption, GPG, key management, terminal interface, source: Rust
 - gpt4free [🛈](https://github.com/xtekky/gpt4free)
   - A community-driven Python package that aggregates multiple LLM providers into a unified interface with OpenAI-compatible APIs, web GUI, and support for image/audio/video generation.
   - Tags: AI-powered, LLM, source: Python
+- gptme [🛈](https://github.com/gptme/gptme)
+  - A personal AI agent for the terminal equipped with shell, Python, web, and vision tools, working with many LLM providers or fully local models.
+  - Tags: agentic coding, AI agents, command line, LLM, source: Python
+- GPUI Kit [🛈](https://github.com/longbridge/gpui-kit)
+  - A Rust framework for building cross-platform desktop applications with GPUI, offering over 75 documented UI components and primitives.
+  - Tags: cross-platform, framework, GUI, library, source: Rust
 - GQL [🛈](https://github.com/AmrDeveloper/GQL)
   - GQL is a query language with a syntax very similar to SQL with a tiny engine to perform queries on .git files instance of database files, the engine executes the query on the fly without the need to create database files or convert .git files into any other format, note that all Keywords in GQL are case-insensitive similar to SQL.
   - Tags: command line, git, querying, search, source: Rust
@@ -800,6 +875,9 @@ Some descriptions are from:
 - hamilton [🛈](https://github.com/dagworks-inc/hamilton)
   - A scalable general purpose micro-framework for defining dataflows in Python.
   - Tags: data pipeline, library, source: Python
+- Hatamoto [🛈](https://github.com/Zen-Labs-Corp/hatamoto)
+  - A self-hosted CMS in a single Go binary backed by PostgreSQL, with a page builder, localization, SEO, forms, a media library, a REST API, and MCP support.
+  - Tags: CMS, Model Context Protocol (MCP), PostgreSQL, self-hosted, single-binary, web UI, website, source: Go
 - Hatchet [🛈](https://github.com/hatchet-dev/hatchet)
   - Background task and durable workflow execution platform built on PostgreSQL, combining task queue, observability, alerting, dashboard, and CLI.
   - Tags: dashboard, orchestrator, PostgreSQL, queue, scheduler, source: Go
@@ -830,6 +908,9 @@ Some descriptions are from:
 - highway [🛈](https://github.com/google/highway)
   - Highway is a C++ library that provides portable SIMD/vector intrinsics - performance-portable, length-agnostic SIMD with runtime dispatch.
   - Tags: library, source: C++
+- Hindsight [🛈](https://github.com/hindsightai/hindsight)
+  - An agent memory system focused on helping AI agents learn over time instead of only recalling conversation history.
+  - Tags: agent memory, AI agents, LLM, source: Python
 - hishtory [🛈](https://github.com/ddworken/hishtory)
   - Your shell history: synced, queryable, and in context
   - Tags: shell, shell history
@@ -839,6 +920,12 @@ Some descriptions are from:
 - Home Assistant [🛈](https://github.com/home-assistant/core)
   - An open source home automation platform emphasizing local control and privacy, with a modular architecture supporting diverse smart devices, automations, and a built-in dashboard.
   - Tags: automation, dashboard, privacy, self-hosted, smart home, source: Python
+- Homer [🛈](https://github.com/homer-dashboard/homer)
+  - A simple static homepage for keeping links to your server's services at hand, configured with a YAML file.
+  - Tags: dashboard, homelab, self-hosted, static site, YAML, source: JavaScript
+- Hop [🛈](https://github.com/Arjun-Ingole/hop)
+  - A small Windows app that installs Linux next to Windows without a USB stick, downloading the chosen system, verifying its checksum, and setting aside disk space.
+  - Tags: GUI, Linux, operating system, Windows, source: PowerShell
 - htop [🛈](https://github.com/htop-dev/htop)
   - htop - an interactive process viewer
   - Tags: command line, monitoring, command line: top
@@ -1007,6 +1094,9 @@ Some descriptions are from:
 - KittenTTS [🛈](https://github.com/KittenML/KittenTTS)
   - An open-source text-to-speech model with just 15 million parameters, delivering realistic voice synthesis with minimal computational requirements.
   - Tags: audio, library, machine learning, speech generation, text-to-speech, source: Python
+- Komodo [🛈](https://github.com/moghtech/komodo)
+  - A tool for building and deploying software across many servers from a single web interface.
+  - Tags: automation, deployment, Docker, self-hosted, web UI, source: Rust
 - Kong [🛈](https://github.com/Kong/kong)
   - A cloud-native API gateway for microservices, AI/LLM traffic, and MCP systems with plugin-based extensibility, advanced routing, load balancing, and authentication.
   - Tags: API, cloud, Kubernetes, LLM gateway, load balancer, reverse proxy, source: Lua
@@ -1046,6 +1136,9 @@ Some descriptions are from:
 - Lance [🛈](https://github.com/lancedb/lance)
   - Lance is a modern columnar data format that is optimized for ML workflows and datasets. Convert from parquet in 2-lines of code for 100x faster random access, a vector index, data versioning, and more. Compatible with pandas, duckdb, polars, pyarrow, with more integrations on the way.
   - Tags: file format, natural language processing, source: Rust
+- LangBot [🛈](https://github.com/langbot-app/LangBot)
+  - A platform for bringing AI agents into chat apps such as Slack, Discord, Telegram, WeChat, and QQ to answer questions and automate tasks.
+  - Tags: AI agents, chat, LLM, self-hosted, Telegram, source: Python
 - LangChain [🛈](https://github.com/langchain-ai/langchain)
   - A framework for building agents and LLM-powered applications that chains together interoperable components and third-party integrations.
   - Tags: AI agents, framework, library, source: Python
@@ -1073,6 +1166,9 @@ Some descriptions are from:
 - lf [🛈](https://github.com/gokcehan/lf)
   - A terminal file manager written in Go inspired by ranger, providing fast, lightweight file browsing with a server/client architecture.
   - Tags: command line, file manager, terminal interface, command line: mc, command line: ranger, source: Go
+- Libredesk [🛈](https://github.com/abhinavxd/libredesk)
+  - A self-hosted customer support desk for email, live chat, and WhatsApp in a single binary, with a shared inbox, a help center, and an AI assistant.
+  - Tags: chat, customer support, email, self-hosted, single-binary, web UI, source: Go
 - LibreTranslate [🛈](https://github.com/LibreTranslate/LibreTranslate)
   - Free and Open Source Machine Translation API. 100% self-hosted, offline capable and easy to setup.
   - Tags: offline, translation
@@ -1130,24 +1226,39 @@ Some descriptions are from:
 - lstr [🛈](https://github.com/bgreenwell/lstr)
   - A fast, minimalist directory tree viewer with classic and interactive viewing modes, supporting LS_COLORS, file icons, permissions, git integration, and .gitignore respect.
   - Tags: command line, file listing, git, terminal interface, command line: ls, source: Rust
+- LTX Desktop [🛈](https://github.com/Lightricks/LTX-Desktop)
+  - A desktop app for generating videos with LTX models locally on NVIDIA GPUs or Apple Silicon Macs.
+  - Tags: AI-powered, GPU, GUI, video generation, source: Python
 - lucky-commit [🛈](https://github.com/not-an-aardvark/lucky-commit)
   - Customize your git commit hashes!
   - Tags: customization, git
+- Luna Translator [🛈](https://github.com/VUILabsAI/Luna-Translator)
+  - A real-time speech translation app with live bilingual captions and translated speech, available for web, iOS, macOS, and Android.
+  - Tags: AI-powered, mobile, speech generation, speech recognition, translation, source: TypeScript
 - Lynx [🛈](https://lynx.invisible-island.net)
   - Lynx is the text web browser.
   - Tags: command line, web browser, source: C
 - Maelstrom [🛈](https://github.com/maelstrom-software/maelstrom)
   - A fast test runner that executes every test in isolated micro-containers, supporting Rust, Go, and Python.
   - Tags: container, sandboxing, source: Rust
+- Magic Wormhole [🛈](https://github.com/magic-wormhole/magic-wormhole)
+  - A command-line tool and library for securely sending files, directories, and text between computers using short, single-use, human-pronounceable codes.
+  - Tags: command line, encryption, file transfer, library, source: Python
 - magika [🛈](https://github.com/google/magika)
   - Magika is a novel AI powered file type detection tool that relies on the recent advance of deep learning to provide accurate detection.
   - Tags: command line, file type detection, source: Python
+- Magnitude [🛈](https://github.com/magnitudedev/magnitude)
+  - An inference engine that spreads open models across GPU, RAM, and SSD so they can run on everyday Macs and PCs, and connects them to coding agents.
+  - Tags: cross-platform, GPU, inference, LLM, source: Rust
 - Mailpit [🛈](https://github.com/axllent/mailpit)
   - Mailpit is a multi-platform email testing tool & API for developers.
   - Tags: email, SMTP server, source: Go
 - Mailroom [🛈](https://github.com/seatgeek/mailroom)
   - A Go framework for creating, routing, and delivering user notifications from external system webhooks with user preference-based routing and multi-transport delivery.
   - Tags: notifications, webhooks, source: Go
+- Mailu [🛈](https://github.com/Mailu/Mailu)
+  - A simple yet full-featured mail server distributed as a set of Docker images, with IMAP, SMTP, webmail, and an administration interface.
+  - Tags: Docker, email, self-hosted, SMTP server, web UI, source: Python
 - make [🛈](https://github.com/mirror/make)
   - GNU Make build automation tool that automatically determines which parts of a program need to be recompiled and issues the commands to rebuild them.
   - Tags: build system, command line, command runner, makefile, command line: make, source: C
@@ -1220,9 +1331,15 @@ Some descriptions are from:
 - mini-coding-agent [🛈](https://github.com/rasbt/mini-coding-agent)
   - A minimal, readable implementation of a local coding agent harness demonstrating workspace snapshots, structured tools, approval handling for risky operations, and session persistence.
   - Tags: agentic coding, AI agents, automation, code generation, command line, source: Python
+- MiniMind [🛈](https://github.com/jingyaogong/minimind)
+  - A project for training a 64M-parameter language model from scratch on a single consumer GPU, with native PyTorch code for pretraining, fine-tuning, and reinforcement learning.
+  - Tags: fine-tuning, guide, LLM, machine learning, training, source: Python
 - MinIO [🛈](https://github.com/minio/minio)
   - A high-performance, S3-compatible object storage solution designed for speed and scalability, powering AI/ML and data-intensive workloads.
   - Tags: cloud, file storage, S3, storage, source: Go
+- Misskey [🛈](https://github.com/misskey-dev/misskey)
+  - A federated, self-hostable social media platform for microblogging.
+  - Tags: federation, self-hosted, social media, web UI, source: TypeScript
 - mitmproxy [🛈](https://github.com/mitmproxy/mitmproxy)
   - An interactive SSL/TLS-capable intercepting proxy for HTTP/1, HTTP/2 and WebSockets, available as a console interface, a web UI and a scriptable command line dump tool.
   - Tags: command line, debugging, network, penetration testing, proxy, security, SSL/TLS, terminal interface, web UI, source: Python
@@ -1250,6 +1367,9 @@ Some descriptions are from:
 - Moonlight [🛈](https://github.com/moonlight-stream/moonlight-qt)
   - An open source PC client for remote gaming through NVIDIA GameStream and Sunshine, with hardware-accelerated decoding, HDR streaming, 7.1 surround sound, and multi-gamepad support across Windows, macOS, and Linux.
   - Tags: cross-platform, gaming, GUI, remote desktop, streaming, source: C++
+- Mountpoint for Amazon S3 [🛈](https://github.com/awslabs/mountpoint-s3)
+  - A high-throughput file client that mounts an Amazon S3 bucket as a local file system.
+  - Tags: cloud, command line, S3, storage, source: Rust
 - Muse [🛈](https://github.com/Lightning-AI/stable-diffusion-deploy)
   - Open source, stable-diffusion production server to show how to deploy diffusion models in a real production environment with: load-balancing, gpu-inference, performance-testing, micro-services orchestration and more.
   - Tags: diffusion model, image generation
@@ -1271,6 +1391,9 @@ Some descriptions are from:
 - navi [🛈](https://github.com/denisidoro/navi)
   - navi is an interactive cheatsheet tool for the command-line.
   - Tags: cheat sheet, command line, source: Rust
+- Navidrome [🛈](https://github.com/navidrome/navidrome)
+  - A self-hosted music collection server and streamer that lets you listen to your library from any browser or mobile device, compatible with Subsonic clients.
+  - Tags: audio, music player, self-hosted, streaming, web UI, source: Go
 - neko [🛈](https://github.com/m1k1o/neko)
   - A self-hosted virtual browser that streams a full desktop environment via WebRTC inside Docker, enabling multi-user collaborative browsing, watch parties, and privacy-focused throwaway sessions.
   - Tags: Docker, remote desktop, self-hosted, web browser, source: Go
@@ -1313,6 +1436,12 @@ Some descriptions are from:
 - nnn [🛈](https://github.com/jarun/nnn)
   - A full-featured terminal file manager that is tiny, nearly zero-config, and incredibly fast with minimal resource usage.
   - Tags: command line, file manager, terminal interface, source: C
+- Node Modules Inspector [🛈](https://github.com/made-in-common/node-modules-inspector)
+  - An interactive web UI for visualizing node_modules, inspecting dependencies, and analyzing install sizes.
+  - Tags: dependency resolution, disk utility, visualization, web UI, source: TypeScript
+- npkill [🛈](https://github.com/voidcosmos/npkill)
+  - An interactive tool that scans the system for heavy development directories such as node_modules, build artifacts, and caches, and removes them to free up disk space.
+  - Tags: command line, deletion tool, disk utility, terminal interface, source: TypeScript
 - nvtop [🛈](https://github.com/Syllo/nvtop)
   - AMD and NVIDIA GPUs htop like monitoring tool
   - Tags: command line, GPU, monitoring
@@ -1424,6 +1553,9 @@ Some descriptions are from:
 - pandas-ai [🛈](https://github.com/Sinaptik-AI/pandas-ai)
   - A Python library enabling natural language interactions with data sources including databases, data lakes, SQL, CSV, and Parquet files using large language models and retrieval-augmented generation.
   - Tags: AI-powered, data processing, visualization, source: Python
+- Pangolin [🛈](https://github.com/fosrl/pangolin)
+  - An identity-aware remote access platform built on WireGuard that combines a reverse proxy and VPN to expose private apps and servers without opening ports.
+  - Tags: authentication, remote access, reverse proxy, security, self-hosted, tunneling, VPN, source: TypeScript
 - paraphrase [🛈](https://github.com/keshavbhatt/paraphrase)
   - An offline AI writing assistant for Linux that proofreads, rewrites tone, summarizes, drafts replies, and translates selected text via a global shortcut, using a local LLM (Gemma via llama.cpp).
   - Tags: AI-powered, command line, GUI, Linux, LLM, offline, privacy, text processing, translation, source: C++
@@ -1439,12 +1571,18 @@ Some descriptions are from:
 - PE-bear [🛈](https://github.com/hasherezade/pe-bear)
   - Multiplatform reversing tool for PE files providing fast and flexible analysis for malware analysts, capable of handling malformed PE files.
   - Tags: binary, cross-platform, forensics, GUI, reverse engineering, security, source: C++
+- PeerTube [🛈](https://github.com/Chocobozzz/PeerTube)
+  - A free, decentralized, and federated video hosting platform based on ActivityPub, created as an ad-free alternative to YouTube, Dailymotion, and Vimeo.
+  - Tags: federation, P2P, self-hosted, streaming, video, web UI, source: TypeScript
 - Pelikan [🛈](https://github.com/twitter/pelikan)
   - Pelikan is framework for developing cache services.
   - Tags: caching
 - Penpot [🛈](https://github.com/penpot/penpot)
   - An open source design platform for teams with real-time collaboration, design tokens, and an inspect mode for code generation, built on open standards like SVG, CSS, and HTML.
   - Tags: design tool, Model Context Protocol (MCP), self-hosted, source: Clojure
+- PentAGI [🛈](https://github.com/vxcontrol/pentagi)
+  - A fully autonomous AI agent system for performing complex penetration testing tasks, with a web interface and support for many LLM providers.
+  - Tags: AI agents, penetration testing, security, self-hosted, web UI, source: Go
 - Perplexica [🛈](https://github.com/ItzCrazyKns/Perplexica)
   - A privacy-focused AI-powered search and answering engine operating entirely on user hardware with local and cloud-based language models.
   - Tags: AI-powered, privacy, web search, source: TypeScript
@@ -1475,12 +1613,15 @@ Some descriptions are from:
 - PhotoFiremark [🛈](https://github.com/avestura/PhotoFiremark)
   - PhotoFiremark hides a photo in another photo
   - Tags: image, steganography, source: C#
+- PhotoGIMP [🛈](https://github.com/Diolinux/PhotoGIMP)
+  - A patch for GIMP 3 that changes its layout to feel familiar to Adobe Photoshop users.
+  - Tags: customization, GUI, image editing, source: Python
 - PhotoPrism [🛈](https://github.com/photoprism/photoprism)
   - An AI-powered, self-hosted photo management application that automatically labels pictures by content and location, recognizes faces, and supports RAW images with WebDAV sync.
   - Tags: AI-powered, face recognition, image, photo management, self-hosted, source: Go
-- Pi.Alert [🛈](https://github.com/pucherot/Pi.Alert)
+- Pi.Alert [🛈](https://github.com/leiweibau/Pi.Alert)
   - A network security monitoring system that continuously scans the network for new devices, disconnections, and IP changes while alerting you with unknown devices.
-  - Tags: monitoring, network, notifications, security, web UI, source: JavaScript
+  - Tags: monitoring, network, notifications, security, web UI, source: PHP
 - Pic Smaller [🛈](https://github.com/joye61/pic-smaller)
   - A browser-based batch image compressor that processes JPEG, PNG, WebP, GIF, SVG, and AVIF files locally via Web Workers and WebAssembly, with HEIC decoding, resizing, cropping, split-view comparison, and ZIP export.
   - Tags: compression, image, image editing, offline, privacy, web UI, WebAssembly, source: TypeScript
@@ -1667,6 +1808,9 @@ Some descriptions are from:
 - Ratatui [🛈](https://github.com/ratatui/ratatui)
   - A Rust crate providing a simple and flexible framework for building text-based user interfaces (TUIs) in the terminal.
   - Tags: framework, library, terminal interface, source: Rust
+- Raven [🛈](https://github.com/mirkobrombin/raven)
+  - Runs Windows applications on Linux without a virtual machine by executing their code directly on the CPU in a sandbox and answering Windows system calls itself.
+  - Tags: Linux, sandboxing, Windows, source: C
 - Readest [🛈](https://github.com/readest/readest)
   - An open-source ebook reader designed for immersive and deep reading experiences, built with Next.js and Tauri. Supports EPUB, MOBI, AZW3, FB2, CBZ, and TXT formats with annotations, full-text search, parallel reading, text-to-speech, dictionary lookups, and translation via DeepL/Yandex.
   - Tags: book collections, cross-platform, ebook reader, full-text search, GUI, offline, source: TypeScript
@@ -1697,6 +1841,9 @@ Some descriptions are from:
 - Reverie [🛈](https://github.com/facebookexperimental/reverie)
   - Reverie is a user space system-call interception framework for Linux. It can be used to intercept, modify, or elide a syscall before the kernel executes it. In essence, Reverie sits at the boundary between user space and kernel space.
   - Tags: library, Linux, system call, source: Rust
+- reverse-api-engineer [🛈](https://github.com/kalil0321/reverse-api-engineer)
+  - Generates an API client for websites without a public API by recording browser traffic, analyzing the underlying requests with a coding agent, and checking that the client works.
+  - Tags: AI-powered, API, code generation, command line, reverse engineering, web scraper, source: Python
 - reverse_ssh [🛈](https://github.com/NHAS/reverse_ssh)
   - Manages reverse shells using native SSH syntax, letting operators connect with ssh, scp, and sftp, with local, remote, and dynamic port forwarding, HTTP/WebSocket/TLS transports, VPN TUN routing, and full Windows shell support.
   - Tags: penetration testing, remote access, reverse SSH, security, SSH, tunneling, source: Go
@@ -1766,6 +1913,9 @@ Some descriptions are from:
 - Sapling [🛈](https://github.com/facebook/sapling)
   - A Scalable, User-Friendly Source Control System.
   - Tags: git, source control system
+- Satori [🛈](https://github.com/vercel/satori)
+  - A library that converts HTML and CSS to SVG, useful for generating Open Graph images and social cards.
+  - Tags: file conversion, HTML, library, SVG, source: TypeScript
 - Scalene [🛈](https://github.com/plasma-umass/scalene)
   - Scalene: a high-performance, high-precision CPU, GPU, and memory profiler for Python.
   - Tags: profiler, source: Python
@@ -1808,6 +1958,9 @@ Some descriptions are from:
 - semantic-grep [🛈](https://github.com/arunsupe/semantic-grep)
   - A semantic search tool that finds text using word embeddings instead of exact string matching, supporting 157+ languages via FastText models.
   - Tags: command line, embeddings, multi-language, search, command line: grep, source: Go
+- Serena [🛈](https://github.com/oraios/serena)
+  - A toolkit that gives coding agents IDE-like semantic code retrieval, editing, refactoring, and debugging at the symbol level through MCP.
+  - Tags: agentic coding, AI agents, code search, Model Context Protocol (MCP), source: Python
 - Serie [🛈](https://github.com/lusingander/serie)
   - A terminal UI that renders a rich git commit graph as inline images (like git log --graph), with search, refs view, and commit details with diffs.
   - Tags: git, terminal interface, visualization, command line: git, source: Rust
@@ -1844,6 +1997,9 @@ Some descriptions are from:
 - sig [🛈](https://github.com/ynqa/sig)
   - sig is an interactive grep (for streaming).
   - Tags: command line, terminal interface, command line: grep, source: Rust
+- Sigma File Manager [🛈](https://github.com/aleksey-hoffman/sigma-file-manager)
+  - A modern file manager for Windows, Linux, and macOS with typo-tolerant global search, tabs, and split view.
+  - Tags: cross-platform, file manager, fuzzy search, GUI, source: TypeScript
 - SkillSpector [🛈](https://github.com/NVIDIA/SkillSpector)
   - A security scanning tool that detects vulnerabilities and malicious patterns in AI agent skills before installation, using static analysis, optional LLM evaluation, and 64 vulnerability patterns with SARIF output.
   - Tags: command line, LLM, security, static code analyzer, vulnerability scanner, source: Python
@@ -1865,6 +2021,9 @@ Some descriptions are from:
 - snitch [🛈](https://github.com/karol-broda/snitch)
   - A user-friendly alternative to ss and netstat that inspects network connections through a clean terminal UI or styled tables.
   - Tags: command line, monitoring, network, network scan, terminal interface, source: Go
+- Social-Engineer Toolkit [🛈](https://github.com/trustedsec/social-engineer-toolkit)
+  - A penetration testing framework for authorized social-engineering assessments, used to test user awareness and validate security controls.
+  - Tags: command line, framework, penetration testing, security, source: Python
 - Sofka [🛈](https://github.com/nklmilojevic/sofka)
   - A terminal UI for Kubernetes clusters with generic resource browsing, native Flux CD and Argo CD operations, background port-forwarding, bulk actions and evidence-based incident views.
   - Tags: Kubernetes, management, terminal interface, source: Rust
@@ -1952,12 +2111,18 @@ Some descriptions are from:
 - Stringzilla [🛈](https://github.com/ashvardanian/Stringzilla)
   - StringZilla is the Godzilla of string libraries, splitting, sorting, and shuffling large textual datasets.
   - Tags: library, text processing, source: Python
+- Strix [🛈](https://github.com/usestrix/strix)
+  - Autonomous AI penetration testing agents that run application code, find vulnerabilities, validate them with proofs-of-concept, and help fix them.
+  - Tags: AI agents, CI/CD, command line, penetration testing, security, vulnerability scanner, source: Python
 - Sunshine [🛈](https://github.com/LizardByte/Sunshine)
   - A self-hosted game streaming server compatible with Moonlight clients, enabling low-latency cloud gaming with hardware encoding for AMD, Intel, and NVIDIA GPUs, a web UI, and HDR/4K support.
   - Tags: gaming, remote desktop, self-hosted, streaming, source: C++
 - Superfile [🛈](https://github.com/MHNightCat/superfile)
   - A modern terminal file manager with intuitive interface, customization support, and cross-platform compatibility.
   - Tags: command line, cross-platform, file manager, terminal interface, command line: mc, command line: ranger, source: Go
+- SurfSense [🛈](https://github.com/MODSetter/SurfSense)
+  - A NotebookLM alternative that runs on your own computer, researching, transforming, and editing confidential documents with local or remote models.
+  - Tags: AI agents, AI-powered, GUI, LLM, privacy, RAG, source: Python
 - Surya [🛈](https://github.com/VikParuchuri/surya)
   - Surya is a document OCR toolkit.
   - Tags: OCR, source: Python
@@ -1994,6 +2159,9 @@ Some descriptions are from:
 - tbmk [🛈](https://github.com/linhx/tbmk)
   - tbmk is a commands bookmark for terminal.
   - Tags: bookmark, command line, source: Go
+- tdl [🛈](https://github.com/iyear/tdl)
+  - A fast Telegram toolkit in a single binary for downloading files (including from protected chats), uploading files, forwarding messages, and exporting messages and members to JSON.
+  - Tags: command line, downloader, file transfer, single-binary, Telegram, source: Go
 - tealdeer [🛈](https://github.com/dbrgn/tealdeer)
   - tealdeer is a very fast implementation of tldr in Rust: Simplified, example based and community-driven man pages.
   - Tags: cheat sheet, command line, source: Rust
@@ -2012,6 +2180,9 @@ Some descriptions are from:
 - termshot [🛈](https://github.com/homeport/termshot)
   - A command-line tool that generates screenshot images of terminal output by capturing ANSI escape codes and rendering them in a styled window frame.
   - Tags: command line, screenshot, source: Go
+- Tern [🛈](https://github.com/stencil-hq/tern)
+  - A Rust-native multiplexing terminal with a GPU-rendered interface and sessions that keep running after the window is closed.
+  - Tags: cross-platform, GUI, terminal emulator, terminal multiplexer, source: Rust
 - Tesseract OCR [🛈](https://github.com/tesseract-ocr/tesseract)
   - Tesseract Open Source OCR Engine.
   - Tags: OCR, source: C++
@@ -2033,6 +2204,9 @@ Some descriptions are from:
 - Tiny RDM [🛈](https://github.com/tiny-craft/tiny-rdm)
   - A lightweight, modern cross-platform Redis desktop GUI client for Mac, Windows, and Linux, also deployable as a web version via Docker.
   - Tags: cross-platform, database management, GUI, Redis, source: Go
+- TinyGo [🛈](https://github.com/tinygo-org/tinygo)
+  - An LLVM-based Go compiler for small places such as microcontrollers, WebAssembly, and command-line tools.
+  - Tags: command line, compiler, WebAssembly, source: Go
 - tinyvector [🛈](https://github.com/0hq/tinyvector)
   - tinyvector - the tiny, least-dumb, speedy vector embedding database.
   - Tags: database, embeddings, vector database, source: Python
@@ -2072,6 +2246,9 @@ Some descriptions are from:
 - Treescope [🛈](https://github.com/google-deepmind/treescope)
   - Interactive HTML pretty-printer and N-dimensional array visualizer for machine learning research in IPython notebooks, with support for JAX, PyTorch, and NumPy.
   - Tags: deep learning, Jupyter, machine learning, visualization, source: Python
+- TREK [🛈](https://github.com/liketrek/TREK)
+  - A self-hosted travel planner with real-time collaboration, live maps, bookings, shared costs, packing lists, journals, and offline support.
+  - Tags: AI-powered, offline, self-hosted, travel, web UI, source: TypeScript
 - Trippy [🛈](https://github.com/fujiapple852/trippy)
   - A network diagnostic tool that combines the functionality of traceroute and ping to assist with the analysis of networking issues.
   - Tags: command line, monitoring, network, terminal interface, source: Rust
@@ -2183,6 +2360,9 @@ Some descriptions are from:
 - Viking [🛈](https://github.com/d3witt/viking)
   - A CLI tool for managing remote bare metal servers with parallel command execution, file transfer, SSH key management, and machine grouping.
   - Tags: command line, management, SSH, source: Go
+- VisiData [🛈](https://github.com/saulpw/visidata)
+  - A terminal spreadsheet for exploring, filtering, and arranging tabular data, supporting TSV, CSV, SQLite, JSON, Excel, HDF5, and many other formats.
+  - Tags: command line, CSV, JSON, spreadsheet, SQLite, terminal interface, TSV, visualization, source: Python
 - Vizro [🛈](https://github.com/mckinsey/vizro)
   - Vizro is a toolkit for creating modular data visualization applications.
   - Tags: library, visualization, source: Python
@@ -2216,6 +2396,9 @@ Some descriptions are from:
 - vsd [🛈](https://github.com/clitic/vsd)
   - vsd - video stream downloader is a command line program to download video streams served over HTTP from websites, HLS and DASH playlists.
   - Tags: command line, downloader, video, video downloader, source: Rust
+- Vulture [🛈](https://github.com/jendrikseipp/vulture)
+  - Finds unused (dead) code in Python programs using static analysis, helping to clean up and find errors in large code bases.
+  - Tags: code quality, command line, Python linter, static code analyzer, source: Python
 - Wails [🛈](https://github.com/wailsapp/wails)
   - Wails is a framework for building desktop applications using Go and Web technologies. It has the ability to wrap both Go code and a web frontend into a single binary. Wails features tools for project creation, compilation, and bundling.
   - Tags: cross-platform, framework, GUI
@@ -2240,6 +2423,9 @@ Some descriptions are from:
 - Web-Check [🛈](https://github.com/lissy93/web-check)
   - All-in-one OSINT tool for comprehensive website analysis, revealing IP info, SSL certificates, DNS records, server headers, redirect chains, and more.
   - Tags: DNS, geolocation, network scan, OSINT, security, SSL/TLS, website, source: TypeScript
+- WeKnora [🛈](https://github.com/Tencent/WeKnora)
+  - An LLM-powered knowledge framework from Tencent for document understanding, combining RAG, agents, and a wiki on the same knowledge bases.
+  - Tags: AI agents, LLM, RAG, self-hosted, semantic search, source: Go
 - Werk [🛈](https://github.com/simonask/werk)
   - A simplistic command runner and build system combining features of just and make, with task dependency management and VS Code language extension support.
   - Tags: build system, command line, command runner, makefile, command line: make, source: Rust
@@ -2273,6 +2459,9 @@ Some descriptions are from:
 - Windows [🛈](https://github.com/dockur/windows)
   - A Docker container solution that enables users to run Windows operating systems virtualized inside Docker, complete with automatic ISO downloading, KVM acceleration, and a web-based viewer interface.
   - Tags: container, Docker, Windows, source: Shell
+- Windshift [🛈](https://github.com/Windshiftapp/windshift)
+  - A work management platform and Jira alternative with sprints, boards, roadmaps, and custom workflows, shipped as a single binary.
+  - Tags: bug tracker, project management, self-hosted, single-binary, web UI, source: Go
 - witr [🛈](https://github.com/pranshuparmar/witr)
   - A CLI tool that explains the causality behind running processes, services, and port bindings by tracing why something is running through process hierarchies and system supervisors.
   - Tags: command line, cross-platform, debugging, monitoring, process management, command line: ps, source: Go
@@ -2282,6 +2471,9 @@ Some descriptions are from:
 - WordLlama [🛈](https://github.com/dleemiller/WordLlama)
   - A fast lightweight NLP toolkit for fuzzy deduplication, similarity computation, ranking, clustering, and semantic text splitting using token embeddings.
   - Tags: deduplication, embeddings, library, natural language processing, source: Python
+- workerd [🛈](https://github.com/cloudflare/workerd)
+  - The JavaScript and WebAssembly runtime behind Cloudflare Workers, usable for self-hosting Workers, local development, or as a programmable HTTP proxy.
+  - Tags: JavaScript engine, proxy, self-hosted, WebAssembly, source: C++
 - workmux [🛈](https://github.com/raine/workmux)
   - Workflow tool combining git worktrees and tmux windows to enable isolated parallel development environments for working on multiple features simultaneously.
   - Tags: automation, command line, workflow, source: Rust
@@ -2291,6 +2483,9 @@ Some descriptions are from:
 - xan [🛈](https://github.com/medialab/xan)
   - A command-line tool for processing CSV files with exceptional speed and low memory usage, offering composable commands for data operations.
   - Tags: command line, CSV, data processing, source: Rust
+- XERJ [🛈](https://github.com/xerj-org/xerj)
+  - A search engine and MCP server for AI agents in a single Rust binary that indexes code, documents, logs, and PDFs for BM25 and vector search.
+  - Tags: agent memory, AI agents, full-text search, Model Context Protocol (MCP), search engine, single-binary, vector search, source: Rust
 - xonsh [🛈](https://github.com/xonsh/xonsh)
   - xonsh is a Python-powered, cross-platform, Unix-gazing shell language and command prompt.
   - Tags: command line, cross-platform, shell, source: Python
@@ -2318,6 +2513,9 @@ Some descriptions are from:
 - yt-dlp [🛈](https://github.com/yt-dlp/yt-dlp)
   - yt-dlp is a youtube-dl fork based on the now inactive youtube-dlc. The main focus of this project is adding new features and patches while also keeping up to date with the original project.
   - Tags: command line, downloader, video, video downloader, source: Python
+- YTDLnis [🛈](https://github.com/deniscerri/ytdlnis)
+  - A video and audio downloader for Android based on yt-dlp, supporting more than 1000 websites.
+  - Tags: Android, downloader, mobile, video downloader, YouTube, source: Kotlin
 - ytop [🛈](https://github.com/cjbassi/ytop) - NO LONGER MAINTAINED)
   - ytop is a TUI based system monitor, this time in Rust!
   - Tags: command line, monitoring, command line: top, source: Rust
@@ -2377,51 +2575,52 @@ List of tags with occurrences in the brackets:
 - 3D image generation (1)
 - ad blocker (3)
 - agent builder (3)
-- agent memory (1)
-- agentic coding (17)
-- AI agents (44)
+- agent memory (3)
+- agentic coding (19)
+- AI agents (55)
 - AI evaluation (2)
 - AI personal assistant (11)
-- AI-powered (78)
+- AI-powered (86)
 - AlphaZero (1)
 - analytics (4)
-- Android (7)
-- API (12)
+- Android (9)
+- API (14)
 - API development platform (4)
 - API testing (6)
 - archive (7)
-- audio (26)
+- audio (28)
 - audio editing (1)
 - audio generation (3)
-- authentication (2)
+- authentication (4)
 - autocomplete (1)
-- automation (36)
+- automation (37)
 - AWS emulator (1)
-- backup (7)
+- backup (8)
 - benchmarking (3)
-- binary (7)
+- binary (8)
 - book collections (2)
 - bookmark (3)
 - bootable USB (2)
 - browser automation (8)
 - browser extension (4)
-- bug tracker (1)
+- bug tracker (2)
 - build system (4)
 - caching (10)
-- chat (10)
+- chat (12)
 - cheat sheet (4)
-- CI/CD (5)
+- CI/CD (7)
 - Claude Code (4)
-- cloud (10)
+- cloud (12)
+- CMS (1)
 - code completion (4)
 - code execution (3)
 - code formatting (2)
-- code generation (11)
-- code quality (3)
+- code generation (12)
+- code quality (4)
 - code review (3)
-- code search (9)
+- code search (10)
 - coloring (3)
-- command line (279)
+- command line (295)
 - command line: cat (1)
 - command line: cd (2)
 - command line: diff (3)
@@ -2447,23 +2646,24 @@ List of tags with occurrences in the brackets:
 - command line: uniq (2)
 - command runner (4)
 - commit message (2)
-- compiler (3)
+- compiler (5)
 - compression (14)
 - computer vision (5)
 - configuration (7)
 - connection manager (3)
 - container (24)
-- content extractor (11)
-- cross-platform (57)
-- CSV (8)
-- customization (8)
-- dashboard (26)
-- data anonymization (1)
+- content extractor (12)
+- cross-platform (63)
+- CSV (9)
+- customer support (2)
+- customization (9)
+- dashboard (28)
+- data anonymization (2)
 - data formatter (5)
-- data generator (2)
+- data generator (3)
 - data labeling (1)
 - data pipeline (4)
-- data processing (18)
+- data processing (19)
 - data recovery (2)
 - data structures (3)
 - data validation (1)
@@ -2478,79 +2678,81 @@ List of tags with occurrences in the brackets:
 - deduplication (11)
 - deep learning (41)
 - deepfake (1)
-- deletion tool (6)
-- dependency resolution (2)
-- deployment (10)
+- deletion tool (7)
+- dependency resolution (3)
+- deployment (11)
 - design tool (1)
 - developer environment (10)
 - diagram (1)
 - diff (4)
 - diffusion model (9)
-- disk utility (11)
+- disk utility (13)
 - DNS (8)
-- Docker (22)
+- Docker (26)
 - Docker Compose (2)
 - documentation (6)
 - dotfiles (3)
-- downloader (10)
+- downloader (12)
 - ebook reader (1)
 - editor (9)
-- email (3)
+- email (6)
 - embeddings (4)
-- encryption (18)
+- encryption (22)
+- energy management (1)
 - environment manager (8)
 - environment variables (2)
 - experiment tracking (3)
 - face recognition (3)
 - face swapping (2)
-- file conversion (6)
+- federation (2)
+- file conversion (7)
 - file format (5)
 - file listing (6)
-- file manager (12)
+- file manager (13)
 - file storage (8)
 - file system watcher (1)
-- file transfer (5)
+- file transfer (8)
 - file type detection (1)
-- filtering (6)
+- filtering (7)
 - find and replace (2)
-- fine-tuning (2)
+- fine-tuning (3)
 - Firebase (3)
 - forensics (5)
 - forms (2)
 - forwarding (6)
 - framerate (3)
-- framework (20)
-- full-text search (9)
+- framework (23)
+- full-text search (10)
 - function calling (1)
-- fuzzy search (8)
+- fuzzy search (9)
 - gaming (3)
 - Gemini (1)
-- geolocation (3)
+- geolocation (4)
 - git (25)
 - GitHub Actions (2)
 - Google Analytics (2)
 - GPG (1)
-- GPU (9)
+- GPU (12)
 - gRPC (1)
-- GUI (75)
-- guide (3)
+- GUI (83)
+- guide (4)
 - hex viewer (2)
-- homelab (5)
-- HTML (5)
+- homelab (7)
+- HTML (7)
 - HTTP client (7)
 - hypermedia (1)
 - icons (2)
 - IDE (3)
 - image (15)
-- image editing (6)
+- image editing (7)
 - image generation (12)
 - in-memory (3)
 - indexing (5)
-- inference (8)
+- inference (11)
 - invoice (1)
 - IP camera (3)
-- JavaScript engine (1)
-- JSON (11)
+- JavaScript engine (2)
+- JSON (12)
 - Jupyter (12)
 - Kafka (2)
 - key management (2)
@@ -2558,33 +2760,35 @@ List of tags with occurrences in the brackets:
 - knowledge graph (2)
 - Kubernetes (11)
 - language detection (3)
-- library (51)
+- library (61)
 - link management (1)
 - linter (12)
-- Linux (11)
+- Linux (13)
 - Linux kernel (2)
-- LLM (47)
+- LLM (55)
 - LLM gateway (6)
 - LLM management (5)
 - LLM-ready (5)
 - load balancer (4)
 - logs (13)
-- machine learning (20)
+- machine learning (22)
 - macOS (1)
 - makefile (3)
-- management (10)
-- Markdown (8)
-- meetings (1)
+- management (11)
+- Markdown (9)
+- meetings (2)
 - memory management (2)
 - mesh network (4)
+- message broker (1)
 - metrics (7)
-- mobile (2)
-- Model Context Protocol (MCP) (13)
+- mobile (5)
+- Model Context Protocol (MCP) (17)
 - model merging (1)
 - monitoring (55)
+- MQTT (1)
 - multi-language (12)
 - music generation (2)
-- music player (1)
+- music player (2)
 - NAS (1)
 - natural language processing (8)
 - NeRFs (1)
@@ -2592,172 +2796,176 @@ List of tags with occurrences in the brackets:
 - network scan (15)
 - Nix (1)
 - No source code (5)
-- note-taking (4)
-- notifications (10)
+- note-taking (5)
+- notifications (11)
 - object detection (3)
 - observability (8)
 - OCR (9)
-- offline (25)
+- offline (27)
 - Ollama (2)
 - OLTP (1)
 - OpenAI (1)
 - OpenTelemetry (2)
-- operating system (3)
+- operating system (4)
 - orchestrator (6)
-- OSINT (6)
-- P2P (7)
+- OSINT (7)
+- P2P (9)
 - package installer (4)
 - package manager (6)
 - parallel execution (4)
 - parsing (5)
-- passwords (5)
+- passwords (6)
 - PDF (4)
-- penetration testing (9)
+- penetration testing (12)
 - photo management (1)
 - Platform-as-a-Service (2)
 - PNG (1)
 - Polars (1)
-- PostgreSQL (10)
+- PostgreSQL (11)
 - presentation (2)
-- privacy (20)
+- privacy (23)
 - Privileged Access Management (PAM) (1)
 - process management (5)
 - profiler (3)
 - progress bar (2)
-- proxy (16)
+- project management (1)
+- proxy (17)
 - pull requests (3)
 - Python interpreter (2)
-- Python linter (7)
+- Python linter (8)
 - Python wrapper (4)
 - QR code (3)
-- quantization (1)
+- quantization (2)
 - querying (5)
 - queue (3)
-- RAG (7)
+- RAG (9)
 - rate limiting (2)
 - Redis (6)
 - regex (6)
-- remote access (5)
+- remote access (6)
 - remote desktop (5)
 - renaming (2)
 - replication (1)
 - report (4)
-- reverse engineering (8)
-- reverse proxy (5)
+- reverse engineering (9)
+- reverse proxy (7)
 - reverse SSH (1)
 - RSS (3)
-- S3 (8)
-- sandboxing (9)
-- scheduler (7)
+- S3 (9)
+- sandboxing (10)
+- scheduler (8)
 - schema validation (1)
 - screensaver (1)
 - screenshot (5)
 - search (18)
-- search engine (4)
+- search engine (5)
 - secret management (3)
 - secrets detector (2)
-- security (48)
-- self-hosted (58)
-- semantic search (6)
+- security (55)
+- self-hosted (83)
+- semantic search (7)
 - serialization (1)
 - shell (9)
 - shell history (2)
 - shell script (3)
-- single-binary (7)
-- smart home (1)
-- SMTP server (2)
-- social media (3)
+- single-binary (12)
+- smart home (2)
+- SMTP server (3)
+- social media (4)
 - source control system (3)
-- source: C (32)
+- source: C (35)
 - source: C# (5)
-- source: C++ (28)
+- source: C++ (30)
 - source: Clojure (2)
 - source: Crystal (1)
 - source: Dart (2)
 - source: Elixir (2)
-- source: Go (112)
+- source: Go (127)
 - source: HTML (1)
-- source: Java (9)
-- source: JavaScript (23)
-- source: Kotlin (2)
+- source: Java (10)
+- source: JavaScript (25)
+- source: Kotlin (3)
 - source: Lua (1)
 - source: Nim (1)
 - source: Perl (1)
-- source: PHP (3)
-- source: PowerShell (1)
-- source: Python (196)
+- source: PHP (4)
+- source: PowerShell (2)
+- source: Python (216)
 - source: Ruby (5)
-- source: Rust (184)
+- source: Rust (192)
 - source: Shell (12)
-- source: TypeScript (92)
+- source: TypeScript (104)
 - source: Zig (4)
-- speech generation (9)
-- speech recognition (13)
-- spreadsheet (1)
+- speech generation (10)
+- speech recognition (14)
+- spreadsheet (2)
 - SQL (14)
 - SQL injection (1)
-- SQLite (7)
+- SQLite (8)
 - SSH (18)
 - SSL/TLS (8)
-- static code analyzer (4)
-- static site (1)
+- static code analyzer (5)
+- static site (2)
 - statistics (4)
 - steganography (1)
-- storage (14)
-- streaming (7)
+- storage (15)
+- streaming (10)
 - Supabase (1)
-- syncing (5)
+- SVG (1)
+- syncing (6)
 - syntax highlighting (2)
 - system call (1)
 - system events (1)
 - TCP (4)
+- Telegram (2)
 - templater (1)
-- terminal emulator (5)
-- terminal interface (61)
-- terminal multiplexer (2)
+- terminal emulator (6)
+- terminal interface (63)
+- terminal multiplexer (3)
 - text generation (2)
 - text processing (6)
 - text-to-speech (8)
 - tokenizer (1)
 - TOML (2)
 - tracing (3)
-- training (3)
-- transcription (13)
-- translation (4)
+- training (4)
+- transcription (14)
+- translation (5)
 - transpiler (1)
-- TSV (1)
-- tunneling (7)
+- travel (1)
+- TSV (2)
+- tunneling (8)
 - type checking (3)
 - UDP (4)
 - unstructured data (3)
 - URL (2)
 - username search (2)
 - vector database (4)
-- vector search (3)
-- video (23)
-- video downloader (7)
-- video editing (7)
-- video generation (1)
+- vector search (4)
+- video (24)
+- video downloader (8)
+- video editing (8)
+- video generation (2)
 - video recording (1)
 - viewer (5)
 - virtual machine (1)
 - virtualization (6)
-- visualization (17)
+- visualization (21)
 - voice cloning (4)
-- VPN (4)
-- vulnerability scanner (13)
+- VPN (5)
+- vulnerability scanner (15)
 - Wake-on-LAN (2)
 - weather (1)
 - web browser (9)
-- web scraper (16)
-- web search (4)
-- web UI (26)
-- WebAssembly (5)
+- web scraper (17)
+- web search (5)
+- web UI (47)
+- WebAssembly (7)
 - webhooks (2)
-- website (6)
+- website (7)
 - Wikipedia (1)
-- Windows (5)
+- Windows (7)
 - workflow (4)
 - XML (4)
-- YAML (5)
-- YouTube (3)
+- YAML (6)
+- YouTube (4)

@@ -34,6 +34,20 @@
         ]
     },
     {
+        "name": "Aegis Authenticator",
+        "url": "https://github.com/beemdevelopment/Aegis",
+        "description": "A free and secure two-factor authentication app for Android that supports HOTP and TOTP, with an encrypted vault and backups.",
+        "tags": [
+            "Android",
+            "authentication",
+            "encryption",
+            "mobile",
+            "offline",
+            "security",
+            "source: Java"
+        ]
+    },
+    {
         "name": "age",
         "url": "https://github.com/FiloSottile/age",
         "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
@@ -191,6 +205,19 @@
         ]
     },
     {
+        "name": "AliasVault",
+        "url": "https://github.com/aliasvault/aliasvault",
+        "description": "An end-to-end encrypted password and email alias manager with a built-in email server for creating a unique identity for every website.",
+        "tags": [
+            "email",
+            "encryption",
+            "passwords",
+            "privacy",
+            "self-hosted",
+            "source: TypeScript"
+        ]
+    },
+    {
         "name": "allocscope",
         "url": "https://github.com/matt-kimball/allocscope",
         "description": "allocscope is a tool for tracking down where the most egregiously large allocations are occurring in a C, C++ or Rust codebase.",
@@ -235,6 +262,32 @@
         ]
     },
     {
+        "name": "anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "A local-first AI notepad for private meetings that works without a meeting bot, stores data in local SQLite, and lets you use your own model keys.",
+        "tags": [
+            "AI-powered",
+            "GUI",
+            "meetings",
+            "note-taking",
+            "privacy",
+            "transcription",
+            "source: Rust"
+        ]
+    },
+    {
+        "name": "Anubis",
+        "url": "https://github.com/TecharoHQ/anubis",
+        "description": "A web AI firewall that challenges incoming connections to protect websites from scraper bots and AI crawlers.",
+        "tags": [
+            "filtering",
+            "reverse proxy",
+            "security",
+            "self-hosted",
+            "source: Go"
+        ]
+    },
+    {
         "name": "AnythingLLM",
         "url": "https://github.com/Mintplex-Labs/anything-llm",
         "description": "An all-in-one desktop and Docker AI application with built-in RAG, no-code agent builder, MCP compatibility, multi-user support, and integration with 30+ LLM providers for creating private ChatGPT-like systems.",
@@ -255,6 +308,18 @@
         "description": "Apprise is a library that allows developers to send notifications to almost all of the most popular notification services available. It features a common and intuitive notification syntax and it supports the handling of images and attachments. A list of notification types and services supported by Apprise is available.",
         "tags": [
             "notifications"
+        ]
+    },
+    {
+        "name": "Arcane",
+        "url": "https://github.com/getarcaneapp/arcane",
+        "description": "A modern web interface for managing Docker, designed to be approachable for everyone.",
+        "tags": [
+            "Docker",
+            "management",
+            "self-hosted",
+            "web UI",
+            "source: Go"
         ]
     },
     {
@@ -329,6 +394,19 @@
             "SQLite",
             "syncing",
             "source: Rust"
+        ]
+    },
+    {
+        "name": "Audiobookshelf",
+        "url": "https://github.com/audiobookshelf/audiobookshelf",
+        "description": "A self-hosted audiobook and podcast server with multi-user support, progress syncing across devices, automatic podcast downloads, and mobile apps.",
+        "tags": [
+            "audio",
+            "self-hosted",
+            "streaming",
+            "syncing",
+            "web UI",
+            "source: JavaScript"
         ]
     },
     {
@@ -421,6 +499,18 @@
             "Linux",
             "syncing",
             "source: Python"
+        ]
+    },
+    {
+        "name": "Backrest",
+        "url": "https://github.com/garethgeorge/backrest",
+        "description": "A web UI and orchestrator for restic that schedules backups, browses snapshots, restores files, and manages repository health.",
+        "tags": [
+            "backup",
+            "scheduler",
+            "self-hosted",
+            "web UI",
+            "source: Go"
         ]
     },
     {
@@ -832,6 +922,20 @@
         ]
     },
     {
+        "name": "CasaOS",
+        "url": "https://github.com/IceWhaleTech/CasaOS",
+        "description": "A simple personal cloud system that turns a machine into a home server, with a Docker app store, file management, and a web dashboard.",
+        "tags": [
+            "cloud",
+            "dashboard",
+            "Docker",
+            "homelab",
+            "self-hosted",
+            "web UI",
+            "source: Go"
+        ]
+    },
+    {
         "name": "catp",
         "url": "https://github.com/rapiz1/catp",
         "description": "catp is a tool for printing the output of a running process. It uses ptrace to intercept syscall and extracts data from the syscall write. catp works for most applications on x86_64 Linux systems. It requires root privilege to run in most systems.",
@@ -1105,6 +1209,20 @@
         ]
     },
     {
+        "name": "Codex Security",
+        "url": "https://github.com/openai/codex-security",
+        "description": "A security harness from OpenAI for finding, validating, and fixing code vulnerabilities, available as a CLI, a TypeScript SDK, and a GitHub Action.",
+        "tags": [
+            "AI-powered",
+            "CI/CD",
+            "command line",
+            "library",
+            "security",
+            "vulnerability scanner",
+            "source: TypeScript"
+        ]
+    },
+    {
         "name": "Codon",
         "url": "https://github.com/exaloop/codon",
         "description": "A high-performance Python compiler that translates code to native machine code without runtime overhead, delivering 10-100x typical speedups compared to standard Python while maintaining near C/C++ performance levels.",
@@ -1210,6 +1328,18 @@
             "speech generation",
             "text-to-speech",
             "source: Python"
+        ]
+    },
+    {
+        "name": "Cosmopolitan",
+        "url": "https://github.com/jart/cosmopolitan",
+        "description": "A C library that makes C/C++ a build-once run-anywhere language, producing binaries that run natively on Linux, macOS, Windows, and BSD without an interpreter or virtual machine.",
+        "tags": [
+            "binary",
+            "compiler",
+            "cross-platform",
+            "library",
+            "source: C"
         ]
     },
     {
@@ -1468,6 +1598,19 @@
         ]
     },
     {
+        "name": "Data Formulator",
+        "url": "https://github.com/microsoft/data-formulator",
+        "description": "An AI-powered tool from Microsoft for connecting, exploring, and visualizing data in one interactive workspace.",
+        "tags": [
+            "AI agents",
+            "AI-powered",
+            "data processing",
+            "visualization",
+            "web UI",
+            "source: Python"
+        ]
+    },
+    {
         "name": "Databasement",
         "url": "https://github.com/David-Crty/databasement",
         "description": "A self-hosted database backup manager with a web UI for scheduling, running and restoring backups across multiple database engines and storage backends, with SSH tunneling and remote agent support.",
@@ -1550,6 +1693,19 @@
         ]
     },
     {
+        "name": "ddgs",
+        "url": "https://github.com/deedy5/ddgs",
+        "description": "A metasearch library that aggregates text, image, video, news, and book results from multiple web search services, with a CLI, an API server, and an MCP server.",
+        "tags": [
+            "API",
+            "command line",
+            "library",
+            "Model Context Protocol (MCP)",
+            "web search",
+            "source: Python"
+        ]
+    },
+    {
         "name": "Deep-Live-Cam",
         "url": "https://github.com/hacksider/Deep-Live-Cam",
         "description": "Real-time face swapping and deepfake video creation application using a single image, with GPU acceleration support for NVIDIA, AMD, and Apple Silicon.",
@@ -1576,6 +1732,18 @@
         ]
     },
     {
+        "name": "DeepInfer",
+        "url": "https://github.com/deepseek-ai/DeepInfer",
+        "description": "A high-performance, large-scale inference framework for DeepSeek models with optimized kernels, parallelism, and structured outputs.",
+        "tags": [
+            "framework",
+            "GPU",
+            "inference",
+            "LLM",
+            "source: Python"
+        ]
+    },
+    {
         "name": "Deepnote",
         "url": "https://github.com/deepnote/deepnote",
         "description": "A drop-in replacement for Jupyter with an AI-first design, sleek UI, and native data integrations that enables working with Python, R, and SQL locally before scaling to cloud collaboration.",
@@ -1596,6 +1764,18 @@
             "web scraper",
             "web search",
             "source: Python"
+        ]
+    },
+    {
+        "name": "Defuddle",
+        "url": "https://github.com/kepano/defuddle",
+        "description": "Extracts the main content of web pages as clean HTML or Markdown by removing clutter such as comments, sidebars, headers, and footers; an alternative to Mozilla Readability.",
+        "tags": [
+            "content extractor",
+            "HTML",
+            "library",
+            "Markdown",
+            "source: TypeScript"
         ]
     },
     {
@@ -2071,6 +2251,18 @@
         ]
     },
     {
+        "name": "Eclipse Mosquitto",
+        "url": "https://github.com/eclipse-mosquitto/mosquitto",
+        "description": "An open source MQTT broker supporting protocol versions 5.0, 3.1.1, and 3.1, with C and C++ client libraries and command-line publish/subscribe utilities.",
+        "tags": [
+            "command line",
+            "library",
+            "message broker",
+            "MQTT",
+            "source: C"
+        ]
+    },
+    {
         "name": "eDEX-UI",
         "url": "https://github.com/GitSquared/edex-ui",
         "description": "eDEX-UI is a fullscreen, cross-platform terminal emulator and system monitor that looks and feels like a sci-fi computer interface.",
@@ -2157,6 +2349,18 @@
         ]
     },
     {
+        "name": "evcc",
+        "url": "https://github.com/evcc-io/evcc",
+        "description": "An EV charge controller and home energy management system that works locally without relying on cloud services.",
+        "tags": [
+            "energy management",
+            "self-hosted",
+            "smart home",
+            "web UI",
+            "source: Go"
+        ]
+    },
+    {
         "name": "exa",
         "url": "https://github.com/ogham/exa",
         "description": "exa is a modern replacement for ls.",
@@ -2226,6 +2430,18 @@
             "face swapping",
             "image",
             "video",
+            "source: Python"
+        ]
+    },
+    {
+        "name": "Faker",
+        "url": "https://github.com/joke2k/faker",
+        "description": "A Python package that generates fake data for bootstrapping databases, stress testing, and anonymizing production data.",
+        "tags": [
+            "command line",
+            "data anonymization",
+            "data generator",
+            "library",
             "source: Python"
         ]
     },
@@ -2304,6 +2520,17 @@
         ]
     },
     {
+        "name": "ffmpeg-skill",
+        "url": "https://github.com/kajisho5/ffmpeg-skill",
+        "description": "A local video editing skill for AI coding agents that turns requested changes into FFmpeg edits and checks the resulting file.",
+        "tags": [
+            "AI agents",
+            "command line",
+            "video editing",
+            "source: Rust"
+        ]
+    },
+    {
         "name": "ffmpeg-webCLI",
         "url": "https://github.com/tejaswigowda/ffmpeg-webCLI",
         "description": "A browser-based video editor running ffmpeg.wasm locally with 30+ operations including conversion, compression, trimming, GIF creation, filters, and Whisper auto-captioning, plus batch processing, operation chaining, and offline PWA support.",
@@ -2315,6 +2542,30 @@
             "video editing",
             "WebAssembly",
             "source: JavaScript"
+        ]
+    },
+    {
+        "name": "Fider",
+        "url": "https://github.com/getfider/fider",
+        "description": "A feedback portal where customers can submit feature requests and suggestions and help prioritize them.",
+        "tags": [
+            "customer support",
+            "self-hosted",
+            "web UI",
+            "source: Go"
+        ]
+    },
+    {
+        "name": "FileCodeBox",
+        "url": "https://github.com/vastsa/FileCodeBox",
+        "description": "A self-hosted service for sharing files and text through pickup codes, with expiry limits, end-to-end encryption, and direct P2P transfer.",
+        "tags": [
+            "encryption",
+            "file transfer",
+            "P2P",
+            "self-hosted",
+            "web UI",
+            "source: Python"
         ]
     },
     {
@@ -2566,6 +2817,19 @@
         "description": "Generate transcripts for audio and video content with a user friendly UI, powered by Open AI's Whisper with automatic translations powered by LibreTranslate.",
         "tags": [
             "transcription"
+        ]
+    },
+    {
+        "name": "ggml",
+        "url": "https://github.com/ggml-org/ggml",
+        "description": "A portable, dependency-free tensor library for machine learning with integer quantization and support for a broad range of hardware backends.",
+        "tags": [
+            "cross-platform",
+            "inference",
+            "library",
+            "machine learning",
+            "quantization",
+            "source: C++"
         ]
     },
     {
@@ -2848,6 +3112,18 @@
         ]
     },
     {
+        "name": "God's Eye View",
+        "url": "https://github.com/bilawalsidhu/gods-eye-view",
+        "description": "A spy-satellite simulator in the browser that uses real data to track satellites, planes, ships, and public cameras on a 3D globe.",
+        "tags": [
+            "geolocation",
+            "OSINT",
+            "visualization",
+            "web UI",
+            "source: JavaScript"
+        ]
+    },
+    {
         "name": "GoFakeS3",
         "url": "https://github.com/johannesboyne/gofakes3",
         "description": "A fake AWS S3 object storage server for local development and integration testing, implementing the S3 API to allow testing of S3-dependent code without a real AWS account.",
@@ -2894,6 +3170,17 @@
         ]
     },
     {
+        "name": "Gotify",
+        "url": "https://github.com/gotify/server",
+        "description": "A simple self-hosted server for sending messages via a REST API and receiving them in real time over WebSocket, with a web UI, plugins, and an Android app.",
+        "tags": [
+            "notifications",
+            "self-hosted",
+            "web UI",
+            "source: Go"
+        ]
+    },
+    {
         "name": "gpg-tui",
         "url": "https://github.com/orhun/gpg-tui",
         "description": "A terminal user interface for managing GnuPG keys, easing operations such as listing, exporting, and signing keys.",
@@ -2914,6 +3201,30 @@
             "AI-powered",
             "LLM",
             "source: Python"
+        ]
+    },
+    {
+        "name": "gptme",
+        "url": "https://github.com/gptme/gptme",
+        "description": "A personal AI agent for the terminal equipped with shell, Python, web, and vision tools, working with many LLM providers or fully local models.",
+        "tags": [
+            "agentic coding",
+            "AI agents",
+            "command line",
+            "LLM",
+            "source: Python"
+        ]
+    },
+    {
+        "name": "GPUI Kit",
+        "url": "https://github.com/longbridge/gpui-kit",
+        "description": "A Rust framework for building cross-platform desktop applications with GPUI, offering over 75 documented UI components and primitives.",
+        "tags": [
+            "cross-platform",
+            "framework",
+            "GUI",
+            "library",
+            "source: Rust"
         ]
     },
     {
@@ -3070,6 +3381,21 @@
         ]
     },
     {
+        "name": "Hatamoto",
+        "url": "https://github.com/Zen-Labs-Corp/hatamoto",
+        "description": "A self-hosted CMS in a single Go binary backed by PostgreSQL, with a page builder, localization, SEO, forms, a media library, a REST API, and MCP support.",
+        "tags": [
+            "CMS",
+            "Model Context Protocol (MCP)",
+            "PostgreSQL",
+            "self-hosted",
+            "single-binary",
+            "web UI",
+            "website",
+            "source: Go"
+        ]
+    },
+    {
         "name": "Hatchet",
         "url": "https://github.com/hatchet-dev/hatchet",
         "description": "Background task and durable workflow execution platform built on PostgreSQL, combining task queue, observability, alerting, dashboard, and CLI.",
@@ -3190,6 +3516,17 @@
         ]
     },
     {
+        "name": "Hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "description": "An agent memory system focused on helping AI agents learn over time instead of only recalling conversation history.",
+        "tags": [
+            "agent memory",
+            "AI agents",
+            "LLM",
+            "source: Python"
+        ]
+    },
+    {
         "name": "hishtory",
         "url": "https://github.com/ddworken/hishtory",
         "description": "Your shell history: synced, queryable, and in context",
@@ -3222,6 +3559,31 @@
             "self-hosted",
             "smart home",
             "source: Python"
+        ]
+    },
+    {
+        "name": "Homer",
+        "url": "https://github.com/homer-dashboard/homer",
+        "description": "A simple static homepage for keeping links to your server's services at hand, configured with a YAML file.",
+        "tags": [
+            "dashboard",
+            "homelab",
+            "self-hosted",
+            "static site",
+            "YAML",
+            "source: JavaScript"
+        ]
+    },
+    {
+        "name": "Hop",
+        "url": "https://github.com/Arjun-Ingole/hop",
+        "description": "A small Windows app that installs Linux next to Windows without a USB stick, downloading the chosen system, verifying its checksum, and setting aside disk space.",
+        "tags": [
+            "GUI",
+            "Linux",
+            "operating system",
+            "Windows",
+            "source: PowerShell"
         ]
     },
     {
@@ -3875,6 +4237,19 @@
         ]
     },
     {
+        "name": "Komodo",
+        "url": "https://github.com/moghtech/komodo",
+        "description": "A tool for building and deploying software across many servers from a single web interface.",
+        "tags": [
+            "automation",
+            "deployment",
+            "Docker",
+            "self-hosted",
+            "web UI",
+            "source: Rust"
+        ]
+    },
+    {
         "name": "Kong",
         "url": "https://github.com/Kong/kong",
         "description": "A cloud-native API gateway for microservices, AI/LLM traffic, and MCP systems with plugin-based extensibility, advanced routing, load balancing, and authentication.",
@@ -4042,6 +4417,19 @@
         ]
     },
     {
+        "name": "LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "A platform for bringing AI agents into chat apps such as Slack, Discord, Telegram, WeChat, and QQ to answer questions and automate tasks.",
+        "tags": [
+            "AI agents",
+            "chat",
+            "LLM",
+            "self-hosted",
+            "Telegram",
+            "source: Python"
+        ]
+    },
+    {
         "name": "LangChain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "A framework for building agents and LLM-powered applications that chains together interoperable components and third-party integrations.",
@@ -4138,6 +4526,20 @@
             "terminal interface",
             "command line: mc",
             "command line: ranger",
+            "source: Go"
+        ]
+    },
+    {
+        "name": "Libredesk",
+        "url": "https://github.com/abhinavxd/libredesk",
+        "description": "A self-hosted customer support desk for email, live chat, and WhatsApp in a single binary, with a shared inbox, a help center, and an AI assistant.",
+        "tags": [
+            "chat",
+            "customer support",
+            "email",
+            "self-hosted",
+            "single-binary",
+            "web UI",
             "source: Go"
         ]
     },
@@ -4357,12 +4759,37 @@
         ]
     },
     {
+        "name": "LTX Desktop",
+        "url": "https://github.com/Lightricks/LTX-Desktop",
+        "description": "A desktop app for generating videos with LTX models locally on NVIDIA GPUs or Apple Silicon Macs.",
+        "tags": [
+            "AI-powered",
+            "GPU",
+            "GUI",
+            "video generation",
+            "source: Python"
+        ]
+    },
+    {
         "name": "lucky-commit",
         "url": "https://github.com/not-an-aardvark/lucky-commit",
         "description": "Customize your git commit hashes!",
         "tags": [
             "customization",
             "git"
+        ]
+    },
+    {
+        "name": "Luna Translator",
+        "url": "https://github.com/VUILabsAI/Luna-Translator",
+        "description": "A real-time speech translation app with live bilingual captions and translated speech, available for web, iOS, macOS, and Android.",
+        "tags": [
+            "AI-powered",
+            "mobile",
+            "speech generation",
+            "speech recognition",
+            "translation",
+            "source: TypeScript"
         ]
     },
     {
@@ -4386,6 +4813,18 @@
         ]
     },
     {
+        "name": "Magic Wormhole",
+        "url": "https://github.com/magic-wormhole/magic-wormhole",
+        "description": "A command-line tool and library for securely sending files, directories, and text between computers using short, single-use, human-pronounceable codes.",
+        "tags": [
+            "command line",
+            "encryption",
+            "file transfer",
+            "library",
+            "source: Python"
+        ]
+    },
+    {
         "name": "magika",
         "url": "https://github.com/google/magika",
         "description": "Magika is a novel AI powered file type detection tool that relies on the recent advance of deep learning to provide accurate detection.",
@@ -4393,6 +4832,18 @@
             "command line",
             "file type detection",
             "source: Python"
+        ]
+    },
+    {
+        "name": "Magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "description": "An inference engine that spreads open models across GPU, RAM, and SSD so they can run on everyday Macs and PCs, and connects them to coding agents.",
+        "tags": [
+            "cross-platform",
+            "GPU",
+            "inference",
+            "LLM",
+            "source: Rust"
         ]
     },
     {
@@ -4413,6 +4864,19 @@
             "notifications",
             "webhooks",
             "source: Go"
+        ]
+    },
+    {
+        "name": "Mailu",
+        "url": "https://github.com/Mailu/Mailu",
+        "description": "A simple yet full-featured mail server distributed as a set of Docker images, with IMAP, SMTP, webmail, and an administration interface.",
+        "tags": [
+            "Docker",
+            "email",
+            "self-hosted",
+            "SMTP server",
+            "web UI",
+            "source: Python"
         ]
     },
     {
@@ -4691,6 +5155,19 @@
         ]
     },
     {
+        "name": "MiniMind",
+        "url": "https://github.com/jingyaogong/minimind",
+        "description": "A project for training a 64M-parameter language model from scratch on a single consumer GPU, with native PyTorch code for pretraining, fine-tuning, and reinforcement learning.",
+        "tags": [
+            "fine-tuning",
+            "guide",
+            "LLM",
+            "machine learning",
+            "training",
+            "source: Python"
+        ]
+    },
+    {
         "name": "MinIO",
         "url": "https://github.com/minio/minio",
         "description": "A high-performance, S3-compatible object storage solution designed for speed and scalability, powering AI/ML and data-intensive workloads.",
@@ -4700,6 +5177,18 @@
             "S3",
             "storage",
             "source: Go"
+        ]
+    },
+    {
+        "name": "Misskey",
+        "url": "https://github.com/misskey-dev/misskey",
+        "description": "A federated, self-hostable social media platform for microblogging.",
+        "tags": [
+            "federation",
+            "self-hosted",
+            "social media",
+            "web UI",
+            "source: TypeScript"
         ]
     },
     {
@@ -4807,6 +5296,18 @@
         ]
     },
     {
+        "name": "Mountpoint for Amazon S3",
+        "url": "https://github.com/awslabs/mountpoint-s3",
+        "description": "A high-throughput file client that mounts an Amazon S3 bucket as a local file system.",
+        "tags": [
+            "cloud",
+            "command line",
+            "S3",
+            "storage",
+            "source: Rust"
+        ]
+    },
+    {
         "name": "Muse",
         "url": "https://github.com/Lightning-AI/stable-diffusion-deploy",
         "description": "Open source, stable-diffusion production server to show how to deploy diffusion models in a real production environment with: load-balancing, gpu-inference, performance-testing, micro-services orchestration and more.",
@@ -4874,6 +5375,19 @@
             "cheat sheet",
             "command line",
             "source: Rust"
+        ]
+    },
+    {
+        "name": "Navidrome",
+        "url": "https://github.com/navidrome/navidrome",
+        "description": "A self-hosted music collection server and streamer that lets you listen to your library from any browser or mobile device, compatible with Subsonic clients.",
+        "tags": [
+            "audio",
+            "music player",
+            "self-hosted",
+            "streaming",
+            "web UI",
+            "source: Go"
         ]
     },
     {
@@ -5035,6 +5549,30 @@
             "file manager",
             "terminal interface",
             "source: C"
+        ]
+    },
+    {
+        "name": "Node Modules Inspector",
+        "url": "https://github.com/made-in-common/node-modules-inspector",
+        "description": "An interactive web UI for visualizing node_modules, inspecting dependencies, and analyzing install sizes.",
+        "tags": [
+            "dependency resolution",
+            "disk utility",
+            "visualization",
+            "web UI",
+            "source: TypeScript"
+        ]
+    },
+    {
+        "name": "npkill",
+        "url": "https://github.com/voidcosmos/npkill",
+        "description": "An interactive tool that scans the system for heavy development directories such as node_modules, build artifacts, and caches, and removes them to free up disk space.",
+        "tags": [
+            "command line",
+            "deletion tool",
+            "disk utility",
+            "terminal interface",
+            "source: TypeScript"
         ]
     },
     {
@@ -5474,6 +6012,21 @@
         ]
     },
     {
+        "name": "Pangolin",
+        "url": "https://github.com/fosrl/pangolin",
+        "description": "An identity-aware remote access platform built on WireGuard that combines a reverse proxy and VPN to expose private apps and servers without opening ports.",
+        "tags": [
+            "authentication",
+            "remote access",
+            "reverse proxy",
+            "security",
+            "self-hosted",
+            "tunneling",
+            "VPN",
+            "source: TypeScript"
+        ]
+    },
+    {
         "name": "paraphrase",
         "url": "https://github.com/keshavbhatt/paraphrase",
         "description": "An offline AI writing assistant for Linux that proofreads, rewrites tone, summarizes, drafts replies, and translates selected text via a global shortcut, using a local LLM (Gemma via llama.cpp).",
@@ -5539,6 +6092,20 @@
         ]
     },
     {
+        "name": "PeerTube",
+        "url": "https://github.com/Chocobozzz/PeerTube",
+        "description": "A free, decentralized, and federated video hosting platform based on ActivityPub, created as an ad-free alternative to YouTube, Dailymotion, and Vimeo.",
+        "tags": [
+            "federation",
+            "P2P",
+            "self-hosted",
+            "streaming",
+            "video",
+            "web UI",
+            "source: TypeScript"
+        ]
+    },
+    {
         "name": "Pelikan",
         "url": "https://github.com/twitter/pelikan",
         "description": "Pelikan is framework for developing cache services.",
@@ -5555,6 +6122,19 @@
             "Model Context Protocol (MCP)",
             "self-hosted",
             "source: Clojure"
+        ]
+    },
+    {
+        "name": "PentAGI",
+        "url": "https://github.com/vxcontrol/pentagi",
+        "description": "A fully autonomous AI agent system for performing complex penetration testing tasks, with a web interface and support for many LLM providers.",
+        "tags": [
+            "AI agents",
+            "penetration testing",
+            "security",
+            "self-hosted",
+            "web UI",
+            "source: Go"
         ]
     },
     {
@@ -5674,6 +6254,17 @@
         ]
     },
     {
+        "name": "PhotoGIMP",
+        "url": "https://github.com/Diolinux/PhotoGIMP",
+        "description": "A patch for GIMP 3 that changes its layout to feel familiar to Adobe Photoshop users.",
+        "tags": [
+            "customization",
+            "GUI",
+            "image editing",
+            "source: Python"
+        ]
+    },
+    {
         "name": "PhotoPrism",
         "url": "https://github.com/photoprism/photoprism",
         "description": "An AI-powered, self-hosted photo management application that automatically labels pictures by content and location, recognizes faces, and supports RAW images with WebDAV sync.",
@@ -5688,7 +6279,7 @@
     },
     {
         "name": "Pi.Alert",
-        "url": "https://github.com/pucherot/Pi.Alert",
+        "url": "https://github.com/leiweibau/Pi.Alert",
         "description": "A network security monitoring system that continuously scans the network for new devices, disconnections, and IP changes while alerting you with unknown devices.",
         "tags": [
             "monitoring",
@@ -5696,7 +6287,7 @@
             "notifications",
             "security",
             "web UI",
-            "source: JavaScript"
+            "source: PHP"
         ]
     },
     {
@@ -6406,6 +6997,17 @@
         ]
     },
     {
+        "name": "Raven",
+        "url": "https://github.com/mirkobrombin/raven",
+        "description": "Runs Windows applications on Linux without a virtual machine by executing their code directly on the CPU in a sandbox and answering Windows system calls itself.",
+        "tags": [
+            "Linux",
+            "sandboxing",
+            "Windows",
+            "source: C"
+        ]
+    },
+    {
         "name": "Readest",
         "url": "https://github.com/readest/readest",
         "description": "An open-source ebook reader designed for immersive and deep reading experiences, built with Next.js and Tauri. Supports EPUB, MOBI, AZW3, FB2, CBZ, and TXT formats with annotations, full-text search, parallel reading, text-to-speech, dictionary lookups, and translation via DeepL/Yandex.",
@@ -6523,6 +7125,20 @@
             "Linux",
             "system call",
             "source: Rust"
+        ]
+    },
+    {
+        "name": "reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Generates an API client for websites without a public API by recording browser traffic, analyzing the underlying requests with a coding agent, and checking that the client works.",
+        "tags": [
+            "AI-powered",
+            "API",
+            "code generation",
+            "command line",
+            "reverse engineering",
+            "web scraper",
+            "source: Python"
         ]
     },
     {
@@ -6794,6 +7410,18 @@
         ]
     },
     {
+        "name": "Satori",
+        "url": "https://github.com/vercel/satori",
+        "description": "A library that converts HTML and CSS to SVG, useful for generating Open Graph images and social cards.",
+        "tags": [
+            "file conversion",
+            "HTML",
+            "library",
+            "SVG",
+            "source: TypeScript"
+        ]
+    },
+    {
         "name": "Scalene",
         "url": "https://github.com/plasma-umass/scalene",
         "description": "Scalene: a high-performance, high-precision CPU, GPU, and memory profiler for Python.",
@@ -6948,6 +7576,18 @@
         ]
     },
     {
+        "name": "Serena",
+        "url": "https://github.com/oraios/serena",
+        "description": "A toolkit that gives coding agents IDE-like semantic code retrieval, editing, refactoring, and debugging at the symbol level through MCP.",
+        "tags": [
+            "agentic coding",
+            "AI agents",
+            "code search",
+            "Model Context Protocol (MCP)",
+            "source: Python"
+        ]
+    },
+    {
         "name": "Serie",
         "url": "https://github.com/lusingander/serie",
         "description": "A terminal UI that renders a rich git commit graph as inline images (like git log --graph), with search, refs view, and commit details with diffs.",
@@ -7093,6 +7733,18 @@
         ]
     },
     {
+        "name": "Sigma File Manager",
+        "url": "https://github.com/aleksey-hoffman/sigma-file-manager",
+        "description": "A modern file manager for Windows, Linux, and macOS with typo-tolerant global search, tabs, and split view.",
+        "tags": [
+            "cross-platform",
+            "file manager",
+            "fuzzy search",
+            "GUI",
+            "source: TypeScript"
+        ]
+    },
+    {
         "name": "SkillSpector",
         "url": "https://github.com/NVIDIA/SkillSpector",
         "description": "A security scanning tool that detects vulnerabilities and malicious patterns in AI agent skills before installation, using static analysis, optional LLM evaluation, and 64 vulnerability patterns with SARIF output.",
@@ -7173,6 +7825,18 @@
             "network scan",
             "terminal interface",
             "source: Go"
+        ]
+    },
+    {
+        "name": "Social-Engineer Toolkit",
+        "url": "https://github.com/trustedsec/social-engineer-toolkit",
+        "description": "A penetration testing framework for authorized social-engineering assessments, used to test user awareness and validate security controls.",
+        "tags": [
+            "command line",
+            "framework",
+            "penetration testing",
+            "security",
+            "source: Python"
         ]
     },
     {
@@ -7512,6 +8176,20 @@
         ]
     },
     {
+        "name": "Strix",
+        "url": "https://github.com/usestrix/strix",
+        "description": "Autonomous AI penetration testing agents that run application code, find vulnerabilities, validate them with proofs-of-concept, and help fix them.",
+        "tags": [
+            "AI agents",
+            "CI/CD",
+            "command line",
+            "penetration testing",
+            "security",
+            "vulnerability scanner",
+            "source: Python"
+        ]
+    },
+    {
         "name": "Sunshine",
         "url": "https://github.com/LizardByte/Sunshine",
         "description": "A self-hosted game streaming server compatible with Moonlight clients, enabling low-latency cloud gaming with hardware encoding for AMD, Intel, and NVIDIA GPUs, a web UI, and HDR/4K support.",
@@ -7535,6 +8213,20 @@
             "command line: mc",
             "command line: ranger",
             "source: Go"
+        ]
+    },
+    {
+        "name": "SurfSense",
+        "url": "https://github.com/MODSetter/SurfSense",
+        "description": "A NotebookLM alternative that runs on your own computer, researching, transforming, and editing confidential documents with local or remote models.",
+        "tags": [
+            "AI agents",
+            "AI-powered",
+            "GUI",
+            "LLM",
+            "privacy",
+            "RAG",
+            "source: Python"
         ]
     },
     {
@@ -7676,6 +8368,19 @@
         ]
     },
     {
+        "name": "tdl",
+        "url": "https://github.com/iyear/tdl",
+        "description": "A fast Telegram toolkit in a single binary for downloading files (including from protected chats), uploading files, forwarding messages, and exporting messages and members to JSON.",
+        "tags": [
+            "command line",
+            "downloader",
+            "file transfer",
+            "single-binary",
+            "Telegram",
+            "source: Go"
+        ]
+    },
+    {
         "name": "tealdeer",
         "url": "https://github.com/dbrgn/tealdeer",
         "description": "tealdeer is a very fast implementation of tldr in Rust: Simplified, example based and community-driven man pages.",
@@ -7737,6 +8442,18 @@
             "command line",
             "screenshot",
             "source: Go"
+        ]
+    },
+    {
+        "name": "Tern",
+        "url": "https://github.com/stencil-hq/tern",
+        "description": "A Rust-native multiplexing terminal with a GPU-rendered interface and sessions that keep running after the window is closed.",
+        "tags": [
+            "cross-platform",
+            "GUI",
+            "terminal emulator",
+            "terminal multiplexer",
+            "source: Rust"
         ]
     },
     {
@@ -7809,6 +8526,17 @@
             "database management",
             "GUI",
             "Redis",
+            "source: Go"
+        ]
+    },
+    {
+        "name": "TinyGo",
+        "url": "https://github.com/tinygo-org/tinygo",
+        "description": "An LLVM-based Go compiler for small places such as microcontrollers, WebAssembly, and command-line tools.",
+        "tags": [
+            "command line",
+            "compiler",
+            "WebAssembly",
             "source: Go"
         ]
     },
@@ -7956,6 +8684,19 @@
             "machine learning",
             "visualization",
             "source: Python"
+        ]
+    },
+    {
+        "name": "TREK",
+        "url": "https://github.com/liketrek/TREK",
+        "description": "A self-hosted travel planner with real-time collaboration, live maps, bookings, shared costs, packing lists, journals, and offline support.",
+        "tags": [
+            "AI-powered",
+            "offline",
+            "self-hosted",
+            "travel",
+            "web UI",
+            "source: TypeScript"
         ]
     },
     {
@@ -8387,6 +9128,22 @@
         ]
     },
     {
+        "name": "VisiData",
+        "url": "https://github.com/saulpw/visidata",
+        "description": "A terminal spreadsheet for exploring, filtering, and arranging tabular data, supporting TSV, CSV, SQLite, JSON, Excel, HDF5, and many other formats.",
+        "tags": [
+            "command line",
+            "CSV",
+            "JSON",
+            "spreadsheet",
+            "SQLite",
+            "terminal interface",
+            "TSV",
+            "visualization",
+            "source: Python"
+        ]
+    },
+    {
         "name": "Vizro",
         "url": "https://github.com/mckinsey/vizro",
         "description": "Vizro is a toolkit for creating modular data visualization applications.",
@@ -8523,6 +9280,18 @@
         ]
     },
     {
+        "name": "Vulture",
+        "url": "https://github.com/jendrikseipp/vulture",
+        "description": "Finds unused (dead) code in Python programs using static analysis, helping to clean up and find errors in large code bases.",
+        "tags": [
+            "code quality",
+            "command line",
+            "Python linter",
+            "static code analyzer",
+            "source: Python"
+        ]
+    },
+    {
         "name": "Wails",
         "url": "https://github.com/wailsapp/wails",
         "description": "Wails is a framework for building desktop applications using Go and Web technologies. It has the ability to wrap both Go code and a web frontend into a single binary. Wails features tools for project creation, compilation, and bundling.",
@@ -8608,6 +9377,19 @@
             "SSL/TLS",
             "website",
             "source: TypeScript"
+        ]
+    },
+    {
+        "name": "WeKnora",
+        "url": "https://github.com/Tencent/WeKnora",
+        "description": "An LLM-powered knowledge framework from Tencent for document understanding, combining RAG, agents, and a wiki on the same knowledge bases.",
+        "tags": [
+            "AI agents",
+            "LLM",
+            "RAG",
+            "self-hosted",
+            "semantic search",
+            "source: Go"
         ]
     },
     {
@@ -8736,6 +9518,19 @@
         ]
     },
     {
+        "name": "Windshift",
+        "url": "https://github.com/Windshiftapp/windshift",
+        "description": "A work management platform and Jira alternative with sprints, boards, roadmaps, and custom workflows, shipped as a single binary.",
+        "tags": [
+            "bug tracker",
+            "project management",
+            "self-hosted",
+            "single-binary",
+            "web UI",
+            "source: Go"
+        ]
+    },
+    {
         "name": "witr",
         "url": "https://github.com/pranshuparmar/witr",
         "description": "A CLI tool that explains the causality behind running processes, services, and port bindings by tracing why something is running through process hierarchies and system supervisors.",
@@ -8774,6 +9569,18 @@
         ]
     },
     {
+        "name": "workerd",
+        "url": "https://github.com/cloudflare/workerd",
+        "description": "The JavaScript and WebAssembly runtime behind Cloudflare Workers, usable for self-hosting Workers, local development, or as a programmable HTTP proxy.",
+        "tags": [
+            "JavaScript engine",
+            "proxy",
+            "self-hosted",
+            "WebAssembly",
+            "source: C++"
+        ]
+    },
+    {
         "name": "workmux",
         "url": "https://github.com/raine/workmux",
         "description": "Workflow tool combining git worktrees and tmux windows to enable isolated parallel development environments for working on multiple features simultaneously.",
@@ -8802,6 +9609,21 @@
             "command line",
             "CSV",
             "data processing",
+            "source: Rust"
+        ]
+    },
+    {
+        "name": "XERJ",
+        "url": "https://github.com/xerj-org/xerj",
+        "description": "A search engine and MCP server for AI agents in a single Rust binary that indexes code, documents, logs, and PDFs for BM25 and vector search.",
+        "tags": [
+            "agent memory",
+            "AI agents",
+            "full-text search",
+            "Model Context Protocol (MCP)",
+            "search engine",
+            "single-binary",
+            "vector search",
             "source: Rust"
         ]
     },
@@ -8919,6 +9741,19 @@
             "video",
             "video downloader",
             "source: Python"
+        ]
+    },
+    {
+        "name": "YTDLnis",
+        "url": "https://github.com/deniscerri/ytdlnis",
+        "description": "A video and audio downloader for Android based on yt-dlp, supporting more than 1000 websites.",
+        "tags": [
+            "Android",
+            "downloader",
+            "mobile",
+            "video downloader",
+            "YouTube",
+            "source: Kotlin"
         ]
     },
     {
